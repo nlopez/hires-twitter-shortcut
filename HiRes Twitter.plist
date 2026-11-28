@@ -18,6 +18,65 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>8907193B-E143-41A6-88D1-254B64770CF1</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{0, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>PropertyName</key>
+										<string>Device Type</string>
+										<key>Type</key>
+										<string>WFPropertyVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>DeviceDetails</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string>￼</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>8907193B-E143-41A6-88D1-254B64770CF1</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>hiresDevice</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.list</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -2778,7 +2837,7 @@ No Twitter link in clipboard.
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
+				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -2796,14 +2855,16 @@ No Twitter link in clipboard.
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -2837,7 +2898,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>167B81CD-2AFC-4B6C-96EA-B6BE20AA9439</string>
+				<string>7290F2A5-7EE9-43CD-B703-16BCFE97F184</string>
 			</dict>
 		</dict>
 		<dict>
@@ -2846,7 +2907,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>CBF00AD6-80EA-4A62-A466-3CA891D36878</string>
+				<string>4F42B41F-B127-4CDC-8391-E44D8EEC1200</string>
 				<key>WFFile</key>
 				<dict>
 					<key>displayName</key>
@@ -2873,7 +2934,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>CD404670-8C41-42DE-891A-85DE0776553A</string>
+				<string>C525DD7C-3276-4709-B6E2-2DC79C2A09F0</string>
 				<key>WFFile</key>
 				<dict>
 					<key>Value</key>
@@ -2881,7 +2942,7 @@ rm -f "$D"/tw_*</string>
 						<key>OutputName</key>
 						<string>Folder</string>
 						<key>OutputUUID</key>
-						<string>CBF00AD6-80EA-4A62-A466-3CA891D36878</string>
+						<string>4F42B41F-B127-4CDC-8391-E44D8EEC1200</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -2902,7 +2963,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
+				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -3057,7 +3118,7 @@ If already installed, open it once</string>
 				<key>GroupingIdentifier</key>
 				<string>D9B0B554-EE5E-4663-8DE5-A9D9F7622102</string>
 				<key>UUID</key>
-				<string>598314A4-01F3-41EC-87DC-85A34D3233DA</string>
+				<string>9B2FAE86-E468-45FF-A732-112B8DE9D4B1</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -3068,7 +3129,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
+				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
 				<key>UUID</key>
 				<string>7BD70D8D-9875-4DA2-A256-827296E996B8</string>
 				<key>WFControlFlowMode</key>
@@ -4973,7 +5034,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -4991,14 +5052,16 @@ If already installed, open it once</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -5051,7 +5114,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>D76BC17D-C1FF-4677-8FC6-674421E08C2D</string>
+				<string>986B5669-E903-41C5-B10A-97B4313398B1</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5060,7 +5123,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -5116,9 +5179,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
 				<key>UUID</key>
-				<string>B0495F99-6865-4D38-8B74-D50A0F16F90E</string>
+				<string>17E9B064-FF1B-4CCF-9889-91D05529F3FD</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -5673,7 +5736,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -5691,14 +5754,16 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -5974,7 +6039,7 @@ HIRES_JS
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>CCF0B24C-2DAA-4BE7-9E59-D0F3ABC3C882</string>
+				<string>B9C76DF1-5678-499E-A33C-9BFF22ED764D</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5983,7 +6048,7 @@ HIRES_JS
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -5996,7 +6061,7 @@ HIRES_JS
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>20E436FA-BC4B-4FC5-9704-9D5D4AC0734C</string>
+				<string>B3366402-9583-4218-A96C-4D493DC9AB4E</string>
 				<key>script</key>
 				<dict>
 					<key>Value</key>
@@ -6218,7 +6283,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
 				<key>UUID</key>
 				<string>A8FA83AB-1578-4869-9826-35FBC16A5006</string>
 				<key>WFControlFlowMode</key>
@@ -6318,7 +6383,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -6336,14 +6401,16 @@ async function tweetMedia() {
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -6357,7 +6424,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6408,9 +6475,9 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
 				<key>UUID</key>
-				<string>5BEE4DBA-F102-410D-849E-251578EF65A3</string>
+				<string>A6AFAFD1-1001-4D57-BC9B-58353C9D9E68</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -6855,7 +6922,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -6873,14 +6940,16 @@ async function tweetMedia() {
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -6894,7 +6963,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6927,9 +6996,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
 				<key>UUID</key>
-				<string>E52F4B39-B464-48EB-842C-07B4A51E23B7</string>
+				<string>D5D56B2A-5466-47CB-899A-725292E71538</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -7987,7 +8056,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -8005,14 +8074,16 @@ Script.complete()</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -8065,7 +8136,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>53DF5A9E-76EF-4181-BC9B-EBF1228F6CC5</string>
+				<string>AA676469-40C0-4143-BBBC-6768224A2FDA</string>
 			</dict>
 		</dict>
 		<dict>
@@ -8074,7 +8145,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -8130,9 +8201,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
 				<key>UUID</key>
-				<string>E82371A5-BFB8-41A2-83D4-80167B38B04E</string>
+				<string>0F8DE59E-8417-4EEA-A658-4F828E58F793</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -8865,7 +8936,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -8883,14 +8954,16 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -8943,7 +9016,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>9798620F-20E3-4B7D-A1EC-C3BA9F9C9144</string>
+				<string>C87CF785-8ABC-48AD-8C1D-6F98B6412CE3</string>
 			</dict>
 		</dict>
 		<dict>
@@ -8952,7 +9025,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -9008,9 +9081,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
 				<key>UUID</key>
-				<string>7F9B5A1D-9976-4CCC-B30C-CD02868A9547</string>
+				<string>D8A43A3E-8181-4DA7-870F-E2A7FAF6E991</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -9676,7 +9749,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -9694,14 +9767,16 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -9754,7 +9829,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>8F76A729-F207-4C66-B0E1-A1467F9FD7C5</string>
+				<string>1D7EBD71-B1CF-49C6-B742-3455F3031102</string>
 			</dict>
 		</dict>
 		<dict>
@@ -9763,7 +9838,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -9819,9 +9894,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
 				<key>UUID</key>
-				<string>26444A0E-A30A-47B7-A3D3-E4093919E36A</string>
+				<string>68D97414-3E0C-41E9-B8F0-55A027B30C88</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11074,7 +11149,7 @@ rm -f tw_0.mp4</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11092,14 +11167,16 @@ rm -f tw_0.mp4</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -11159,7 +11236,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>F8CF5C2D-A213-4BDD-A3B3-8CE9D532B585</string>
+				<string>6AAD3810-C74D-4E5C-A92D-8E785DED7AEA</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11168,7 +11245,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11206,9 +11283,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
 				<key>UUID</key>
-				<string>4003275D-B4F5-42EA-B076-2E62ACBEFF6D</string>
+				<string>4E92BBDC-0CFA-4E19-B5A3-3C25DAA2F595</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11290,7 +11367,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11308,14 +11385,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -11375,7 +11454,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>73227449-0562-4F52-BBB5-D899A01CF078</string>
+				<string>9A4E90BB-1AF8-4595-94A3-F1DD366F8B12</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11384,7 +11463,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11440,9 +11519,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
 				<key>UUID</key>
-				<string>C42CF572-3432-4BC5-9105-2029946E49E6</string>
+				<string>04A78010-273E-4228-B7F0-3C2DFDEB9265</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11832,7 +11911,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11850,14 +11929,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -11871,7 +11952,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11902,9 +11983,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
 				<key>UUID</key>
-				<string>8B367A00-6ADC-4B68-A0DC-36AED6F1D673</string>
+				<string>265951E1-BC18-4A5F-82EB-B5ACFED3D0EE</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -12050,7 +12131,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12068,14 +12149,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -12089,7 +12172,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>AFE892E1-6112-4765-AD6C-B65B6960F047</string>
+				<string>7FB3A453-4DF4-4E61-B673-8C8141486182</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12151,7 +12234,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12162,7 +12245,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>AC687A5F-DB1F-4594-85C2-186F509C35FF</string>
+				<string>48BAB8E5-84B7-493F-AD1E-767855EB8029</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12227,7 +12310,7 @@ ffmpeg -v error -stats -protocol_whitelist file,tls,tcp,https,crypto -i tw_1.m3u
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
 				<key>UUID</key>
 				<string>7484EEF6-6712-44E6-985F-A6182321306D</string>
 				<key>WFControlFlowMode</key>
@@ -12409,7 +12492,7 @@ open shortcuts:</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12427,14 +12510,16 @@ open shortcuts:</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -12494,7 +12579,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>B43052B8-DF16-4CFA-A38B-CDF3E37FF4EF</string>
+				<string>960ED349-F6E9-41A3-B634-D7F628ABB76C</string>
 			</dict>
 		</dict>
 		<dict>
@@ -12503,7 +12588,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12541,9 +12626,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
 				<key>UUID</key>
-				<string>165EFC56-09E2-4DA1-9215-D5DFD8546103</string>
+				<string>0DD5CF71-A250-413B-B17C-572796954557</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -12649,7 +12734,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12667,14 +12752,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -12688,7 +12775,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12705,9 +12792,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
 				<key>UUID</key>
-				<string>B07E0DD8-2CCC-49A7-93FE-FBEB0A11C17E</string>
+				<string>6AD7490A-E47D-48EE-985B-36DB2D9BBD1B</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -15453,7 +15540,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -15471,14 +15558,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -15492,7 +15581,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -15523,9 +15612,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
 				<key>UUID</key>
-				<string>81BAA50A-7FA2-4635-B4CC-339A0C302B90</string>
+				<string>90FCFBD6-D5AF-47AC-92FB-CDDAA50EC1C1</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -16040,7 +16129,7 @@ echo</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -16058,14 +16147,16 @@ echo</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -16125,7 +16216,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>229E7D0A-38AE-4565-800E-0EE9F809CBC7</string>
+				<string>F2DEAF0F-FD9A-45FA-A8DA-3FF273458B39</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16134,7 +16225,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -16182,9 +16273,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
 				<key>UUID</key>
-				<string>E7A6ABE4-5736-4437-A1B9-C57023FD1492</string>
+				<string>B214ADC0-FCDB-4009-89D6-E88195F1413D</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -18622,7 +18713,7 @@ rm -f tw_done*
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -18640,14 +18731,16 @@ rm -f tw_done*
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -18707,7 +18800,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>F8325CBF-ED86-4AE6-BBF7-C0CD1D046459</string>
+				<string>2E44F0D1-9E51-42C4-88AC-6C22780B43D4</string>
 			</dict>
 		</dict>
 		<dict>
@@ -18716,7 +18809,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -18756,9 +18849,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
 				<key>UUID</key>
-				<string>2CF583E3-83CE-439A-9FAF-653F216C81A4</string>
+				<string>A46D7F37-8859-487B-B796-71C5D19CD4C1</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -18842,7 +18935,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -18860,14 +18953,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -18927,7 +19022,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>87A3AA3C-6B74-4D78-B11D-466C30E7A2E3</string>
+				<string>58813140-3D08-4687-B6F3-8EC0CA403DEB</string>
 			</dict>
 		</dict>
 		<dict>
@@ -18936,7 +19031,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -18992,9 +19087,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
 				<key>UUID</key>
-				<string>A308DC46-5A67-4CDD-9C14-9C24DE3B67C5</string>
+				<string>9344AC83-937E-4087-807D-B5B6D4C69671</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -19558,7 +19653,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -19576,14 +19671,16 @@ exit 0
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -19617,7 +19714,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>DE93D8EF-A82F-4931-9F43-D250AEF9F351</string>
+				<string>948A221C-8D1B-4817-91AB-F2B9667322AE</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19626,7 +19723,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -19654,9 +19751,9 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
 				<key>UUID</key>
-				<string>97CC1F2B-5B4F-4ACC-ADD3-E75AD3F79AC2</string>
+				<string>94646ACE-5FA4-469B-9245-AA26D2C4B38A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -21063,7 +21160,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -21081,14 +21178,16 @@ rm -f "$D"/tw_*</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -21141,7 +21240,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>8CC06745-75B3-4657-BCCA-D9E047E717BF</string>
+				<string>3445B96F-5EF5-4E6F-9E1D-377BA8CB8630</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21150,7 +21249,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -21206,9 +21305,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
 				<key>UUID</key>
-				<string>9E4F515B-F53E-45AB-8AA0-D454FB3BF6E3</string>
+				<string>5DA16A1D-A6FD-4810-9BE6-63BB00F1CC95</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -21830,7 +21929,7 @@ Select Album to Save Media:
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -21848,14 +21947,16 @@ Select Album to Save Media:
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -21908,7 +22009,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>9EFAA68A-6611-4236-A40B-70D5DAD81E8C</string>
+				<string>9C04060D-4D48-4D18-9710-A0E5CDD4A6E5</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21917,7 +22018,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -21973,9 +22074,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
 				<key>UUID</key>
-				<string>BABB0F65-6175-42D6-A49D-389D63D3AA8E</string>
+				<string>046003E3-A14F-4F1F-88AF-9E6FAF9A287C</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -25644,7 +25745,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -25662,14 +25763,16 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -25722,7 +25825,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>7E47F46F-5347-4A53-9A34-8AA9F5288A35</string>
+				<string>643C819D-9ACE-42C7-928E-3C65AF4A9D89</string>
 			</dict>
 		</dict>
 		<dict>
@@ -25731,7 +25834,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -25787,9 +25890,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
 				<key>UUID</key>
-				<string>82246C6B-2205-414C-BEA6-A6CC664891BE</string>
+				<string>2BD0C8F8-1580-430E-A087-7DF6A5714909</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26021,7 +26124,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26039,14 +26142,16 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -26073,7 +26178,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26109,9 +26214,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
 				<key>UUID</key>
-				<string>332A903C-EA3F-4D32-9F63-175E971F4533</string>
+				<string>469F5813-485E-47B5-B609-27CF56FF2C82</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26222,7 +26327,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26240,14 +26345,16 @@ Script.complete()</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -26261,7 +26368,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26276,7 +26383,7 @@ Script.complete()</string>
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>33681695-516F-4413-AEC6-2361D66F5AB1</string>
+				<string>BE61039B-BBF4-42D0-B82B-B8C883147DE6</string>
 				<key>script</key>
 				<string>let fm = FileManager.local()
 let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
@@ -26306,7 +26413,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
 				<key>UUID</key>
 				<string>E4894CE0-CECF-491B-8C5A-210F04B95F30</string>
 				<key>WFControlFlowMode</key>
@@ -27531,7 +27638,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -27549,14 +27656,16 @@ return {}</string>
 							<key>Aggrandizements</key>
 							<array>
 								<dict>
-									<key>PropertyName</key>
-									<string>Device Type</string>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
-									<string>WFPropertyVariableAggrandizement</string>
+									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
 							</array>
 							<key>Type</key>
-							<string>DeviceDetails</string>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -27588,7 +27697,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -27619,9 +27728,9 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
 				<key>UUID</key>
-				<string>0AE9BBE0-95B5-4930-9D21-A32A68DBFB47</string>
+				<string>9C050171-C597-4F48-A43D-A40214B3FA0B</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>

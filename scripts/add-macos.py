@@ -76,6 +76,31 @@ def action(ident, **params):
     return {"WFWorkflowActionIdentifier": ident, "WFWorkflowActionParameters": params}
 
 
+DEVICE_VAR = "hiresDevice"
+
+
+def device_type_text():
+    """Stores Device Type as text. Comparing the Device Type property directly
+    with "is Mac" never matches, but comparing this text does."""
+    text = action(
+        "is.workflow.actions.gettext",
+        UUID=new_uuid(),
+        WFTextActionText=token_string({
+            "Type": "DeviceDetails",
+            "Aggrandizements": [{"Type": "WFPropertyVariableAggrandizement", "PropertyName": "Device Type"}],
+        }),
+    )
+    store = action(
+        "is.workflow.actions.setvariable",
+        WFVariableName=DEVICE_VAR,
+        WFInput={
+            "Value": {"Type": "ActionOutput", "OutputUUID": text["WFWorkflowActionParameters"]["UUID"], "OutputName": "Text"},
+            "WFSerializationType": "WFTextTokenAttachment",
+        },
+    )
+    return [text, store]
+
+
 def if_mac(group):
     return action(
         "is.workflow.actions.conditional",
@@ -87,8 +112,9 @@ def if_mac(group):
             "Type": "Variable",
             "Variable": {
                 "Value": {
-                    "Type": "DeviceDetails",
-                    "Aggrandizements": [{"Type": "WFPropertyVariableAggrandizement", "PropertyName": "Device Type"}],
+                    "Type": "Variable",
+                    "VariableName": DEVICE_VAR,
+                    "Aggrandizements": [{"Type": "WFCoercionVariableAggrandizement", "CoercionItemClass": "WFStringContentItem"}],
                 },
                 "WFSerializationType": "WFTextTokenAttachment",
             },
@@ -313,6 +339,8 @@ def main(src_path, dst_path):
         shortcuts_folder,
         work_folder,
     ], keep_output=True)
+
+    a[1:1] = device_type_text()
 
     Path(dst_path).write_bytes(plistlib.dumps(wf, fmt=plistlib.FMT_XML, sort_keys=True))
 
