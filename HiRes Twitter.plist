@@ -2774,6 +2774,141 @@ No Twitter link in clipboard.
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+rm -f "$D"/tw_*</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>167B81CD-2AFC-4B6C-96EA-B6BE20AA9439</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.file</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>CBF00AD6-80EA-4A62-A466-3CA891D36878</string>
+				<key>WFFile</key>
+				<dict>
+					<key>displayName</key>
+					<string>Shortcuts</string>
+					<key>fileLocation</key>
+					<dict>
+						<key>WFFileLocationType</key>
+						<string>Shortcuts</string>
+						<key>appContainerBundleIdentifier</key>
+						<string>com.apple.shortcuts</string>
+						<key>fileProviderDomainID</key>
+						<string>com.apple.CloudDocs.MobileDocumentsFileProvider</string>
+						<key>relativeSubpath</key>
+						<string></string>
+					</dict>
+					<key>filename</key>
+					<string>Documents</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.documentpicker.open</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>CD404670-8C41-42DE-891A-85DE0776553A</string>
+				<key>WFFile</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Folder</string>
+						<key>OutputUUID</key>
+						<string>CBF00AD6-80EA-4A62-A466-3CA891D36878</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFFileErrorIfNotFound</key>
+				<true/>
+				<key>WFGetFilePath</key>
+				<string>HiRes Twitter</string>
+				<key>WFShowFilePicker</key>
+				<false/>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -2921,6 +3056,19 @@ If already installed, open it once</string>
 			<dict>
 				<key>GroupingIdentifier</key>
 				<string>D9B0B554-EE5E-4663-8DE5-A9D9F7622102</string>
+				<key>UUID</key>
+				<string>598314A4-01F3-41EC-87DC-85A34D3233DA</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>F03CB5B8-2D84-4E3E-AEA5-5CE438EF8F9A</string>
 				<key>UUID</key>
 				<string>7BD70D8D-9875-4DA2-A256-827296E996B8</string>
 				<key>WFControlFlowMode</key>
@@ -4821,6 +4969,104 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>D76BC17D-C1FF-4677-8FC6-674421E08C2D</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -4862,6 +5108,19 @@ If already installed, open it once</string>
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>CC4615EF-0543-4F48-BD8A-20643D61BDBD</string>
+				<key>UUID</key>
+				<string>B0495F99-6865-4D38-8B74-D50A0F16F90E</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -5410,13 +5669,334 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{2536, 1}</key>
+							<dict>
+								<key>OutputName</key>
+								<string>ID</string>
+								<key>OutputUUID</key>
+								<string>C08B8CC7-445B-48B2-B606-DA8C75C5A55B</string>
+								<key>Type</key>
+								<string>ActionOutput</string>
+							</dict>
+							<key>{2555, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>id</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs the shortcut's Scriptable tweet lookup under Node.js and prints its JSON result.
+if ! command -v node &gt;/dev/null; then
+	echo '{"error":{"message":"HiRes Twitter on macOS needs Node.js. Install it with: brew install node"}}'
+	exit 0
+fi
+node &lt;&lt;'HIRES_JS'
+// Minimal stand-ins for the Scriptable APIs that the shortcut's inline scripts use.
+// Scriptable keeps a cookie store and sends a Safari user agent, and x.com rejects
+// guest requests without both, so Request does the same for x.com and twitter.com.
+const fs = require('fs')
+const nodePath = require('path')
+const jar = {}
+const sameSite = url =&gt; /^https:\/\/([^/]+\.)?(x|twitter)\.com\//.test(url)
+class Request {
+	constructor(url) { this.url = url; this.method = 'GET'; this.headers = {}; this.body = undefined; this.timeoutInterval = 60 }
+	async loadString() {
+		const headers = { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15', ...this.headers }
+		if (sameSite(this.url) &amp;&amp; Object.keys(jar).length) headers.Cookie = Object.entries(jar).map(([k, v]) =&gt; k + '=' + v).join('; ')
+		const r = await fetch(this.url, { method: this.method, headers, body: this.body, signal: AbortSignal.timeout(this.timeoutInterval * 1000) })
+		const cookies = r.headers.getSetCookie().map(c =&gt; { const [nv] = c.split(';'); const i = nv.indexOf('='); return { name: nv.slice(0, i), value: nv.slice(i + 1) } })
+		if (sameSite(this.url)) cookies.forEach(c =&gt; jar[c.name] = c.value)
+		this.response = { statusCode: r.status, headers: Object.fromEntries(r.headers), cookies }
+		return await r.text()
+	}
+	async loadJSON() { return JSON.parse(await this.loadString()) }
+};
+const FileManager = {
+	local: () =&gt; ({
+		documentsDirectory: () =&gt; { const d = process.env.HIRES_STATE_DIR; fs.mkdirSync(d, { recursive: true }); return d },
+		joinPath: (a, b) =&gt; nodePath.join(a, b),
+		fileExists: p =&gt; fs.existsSync(p),
+		readString: p =&gt; fs.readFileSync(p, 'utf8'),
+		writeString: (p, s) =&gt; fs.writeFileSync(p, s),
+	}),
+};
+(async () =&gt; {
+let id = '￼'
+let shortcut = '￼'
+let fm = FileManager.local()
+let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
+let pref = fm.fileExists(path) ? JSON.parse(fm.readString(path)) : {enupdate:0}
+if (wait = pref.wait) {
+	delete pref.wait
+	fm.writeString(path, JSON.stringify(pref))
+	if ((delay = Math.trunc((new Date(wait).getTime() - Date.now())/1000)) &gt; 0) return {wait:delay}
+}
+let qid = '_8aYOgEDz35BrBcBal1-_w';
+let qid2 = 'kLXoXTloWpv9d2FSXRg-Tg';
+let bearer = 'AAAAAAAAAAAAAAAAAAAAANRILgAAAAAAnNwIzUejRCOuH5E6I8xnZz4puTs%3D1Zv7ttfk8LF81IUq16cHjhLTvJu4FA33AGWWjCpTnA';
+
+let [o1, o2] = await Promise.all([updateCheck(), tweetMedia()])
+return {...o1, ...o2}
+
+async function updateCheck() {
+	let output = {}
+	if ((d = Date.now()) &gt; (pref.enupdate ?? 0) + 79200000) { // 22 hr
+		let r = new Request('https://update.gluebyte.workers.dev/?id=' + shortcut)
+		r.timeoutInterval = 3
+		try {
+			output.version = await r.loadString()
+			pref.enupdate = d
+			try { fm.writeString(path, JSON.stringify(pref)) } catch { return {init:1} }
+		} catch {}
+	}
+	return output
+}
+
+async function tweetMedia() {
+	async function tweetDetail() {
+		let r = new Request('https://x.com/i/api/graphql/' + qid2 + '/TweetResultByRestId?variables=%7B%22tweetId%22%3A%22' + id + '%22%2C%22includePromotedContent%22%3Atrue%2C%22withBirdwatchNotes%22%3Atrue%2C%22withVoice%22%3Atrue%2C%22withCommunity%22%3Atrue%7D&amp;features=%7B%22creator_subscriptions_tweet_preview_api_enabled%22%3Atrue%2C%22premium_content_api_read_enabled%22%3Afalse%2C%22communities_web_enable_tweet_community_results_fetch%22%3Atrue%2C%22c9s_tweet_anatomy_moderator_badge_enabled%22%3Atrue%2C%22responsive_web_grok_analyze_button_fetch_trends_enabled%22%3Afalse%2C%22responsive_web_grok_analyze_post_followups_enabled%22%3Atrue%2C%22responsive_web_jetfuel_frame%22%3Atrue%2C%22responsive_web_grok_share_attachment_enabled%22%3Atrue%2C%22articles_preview_enabled%22%3Atrue%2C%22responsive_web_edit_tweet_api_enabled%22%3Atrue%2C%22graphql_is_translatable_rweb_tweet_is_translatable_enabled%22%3Atrue%2C%22view_counts_everywhere_api_enabled%22%3Atrue%2C%22longform_notetweets_consumption_enabled%22%3Atrue%2C%22responsive_web_twitter_article_tweet_consumption_enabled%22%3Atrue%2C%22tweet_awards_web_tipping_enabled%22%3Afalse%2C%22responsive_web_grok_show_grok_translated_post%22%3Afalse%2C%22responsive_web_grok_analysis_button_from_backend%22%3Atrue%2C%22creator_subscriptions_quote_tweet_preview_enabled%22%3Afalse%2C%22freedom_of_speech_not_reach_fetch_enabled%22%3Atrue%2C%22standardized_nudges_misinfo%22%3Atrue%2C%22tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled%22%3Atrue%2C%22longform_notetweets_rich_text_read_enabled%22%3Atrue%2C%22longform_notetweets_inline_media_enabled%22%3Atrue%2C%22profile_label_improvements_pcf_label_in_post_enabled%22%3Atrue%2C%22responsive_web_profile_redirect_enabled%22%3Afalse%2C%22rweb_tipjar_consumption_enabled%22%3Atrue%2C%22verified_phone_label_enabled%22%3Afalse%2C%22responsive_web_grok_image_annotation_enabled%22%3Atrue%2C%22responsive_web_grok_imagine_annotation_enabled%22%3Atrue%2C%22responsive_web_grok_community_note_auto_translation_is_enabled%22%3Afalse%2C%22responsive_web_graphql_skip_user_profile_image_extensions_enabled%22%3Afalse%2C%22responsive_web_graphql_timeline_navigation_enabled%22%3Atrue%2C%22responsive_web_enhance_cards_enabled%22%3Afalse%7D&amp;fieldToggles=%7B%22withArticleRichContentState%22%3Atrue%2C%22withArticlePlainText%22%3Afalse%7D')
+		r.headers = {'Origin':'https://x.com', 'Referer':'https://x.com/', 'x-twitter-active-user':'yes', 'Authorization':'Bearer ' + bearer, ...headers}
+		tw = await r.loadString()
+		return r.response
+	}
+
+	let tw;
+	let r = new Request('https://api.x.com/1.1/guest/activate.json');
+	r.method = 'POST';
+	r.headers = {'Authorization':'Bearer ' + bearer, 'Content-Type':'application/x-www-form-urlencoded'};
+	let home =  await r.loadJSON();
+	let headers;
+	if (gt = home.guest_token) {
+		headers = {'X-Guest-Token':gt}
+	} else {
+		let d = {};
+		r.response.cookies?.forEach(a =&gt; d[a.name] = a.value);
+		if (d.auth_token) headers = {'x-csrf-token':d.ct0, 'x-twitter-auth-type':'OAuth2Session'};
+	}
+	let res = await tweetDetail();
+	if (res.statusCode != 200) { return tw.includes('"code":336') ? {error:{code:336, statusCode:403}} : (tw.includes('"code":88') ? {error:{message:'Exceeded Daily Limit'}} : (res.statusCode == 429 ? {error:{code:179, message:'Rate limit exceeded'}} : (tw.includes('"code":32}') ? {error:{code:179, message:'Authentication Failed'}} : {error:{statusCode:res.statusCode, message:tw}}))) }
+	tw = (tw[0] === '{') ? JSON.parse(tw) : {}
+	let results = tw.data?.tweetResult?.result
+	if (!results) {
+		results = tw.data?.threaded_conversation_with_injections_v2?.instructions;
+		results = results?.[0]?.entries ?? results?.[1]?.entries;
+		if (!results) {
+			return {error:(tw.errors &amp;&amp; tw.errors[0].code != 37) ? {code:tw.errors[0].code, message:tw.errors[0].message} : {code:999, message:'Status Code '+res.statusCode}}
+		}
+		results.some( e =&gt; e.entryId.endsWith('-'+id) &amp;&amp; (results = e.content.itemContent) )
+		if (tomb = results.tombstoneInfo || results.tweet_results?.result?.tombstone) {
+			let me;
+			if (headers['x-twitter-auth-type']) {
+				r = new Request('https://api.x.com/1.1/account/multi/list.json');
+				r.headers = {'Authorization':'Bearer ' + bearer, ...headers};
+				me = (await r.loadJSON()).users?.[0].screen_name;
+			}
+			return {me:me, error:{code:179, message:tomb.richText?.text || tomb.text?.text}};
+		}
+		results = results.tweet_results.result;
+	}
+	results = results.tweet || results;
+	if (!results.core?.user_results) {
+		return {error:{code: (results.reason === 'Protected' || results.reason?.includes('LoggedOut') || results.reason?.includes('Nsfw') || results['__typename'] === 'TweetTombstone') ? 179 : 99, message:results.tombstone?.text?.text || results}}
+	}
+	if (rt = results.legacy.retweeted_status_result?.result) { results = rt }
+	let output = {user:results.core.user_results.result.core.screen_name || results.core.user_results.result.legacy.screen_name};
+	let live;
+	if ((response = results.legacy) &amp;&amp; ((media = response.extended_entities?.media) || ((card = results.card?.legacy?.binding_values?.[0]) &amp;&amp; (card.key==='unified_card' &amp;&amp; (media = JSON.parse(card.value?.string_value ?? '{}').media_entities ?? {}) &amp;&amp; (media = Object.values(media).filter(a=&gt;a.source_user_id_str)) || (card.key = 'image_large' &amp;&amp; (media = card.value?.image_value)))) || ((space = response.entities?.urls?.[0]?.expanded_url)??'').includes('/i/spaces/') || ((live = space)??'').includes('/i/broadcasts/') || (live??'').includes('pscp.tv/'))) {
+		output.created = Math.trunc(new Date(response.created_at).getTime()/1000)
+		if (media?.url) {
+			output = {...output, url:[media.url], mediainfo:[{type:'photo', width:media.width, height:media.height}]};
+		} else if (media) {
+			output.url = []
+			output.mediainfo = []
+			for (let m of media) {
+				let d = {type:m.type, width:m.original_info.width, height:m.original_info.height}
+				if (m.type === 'photo') {
+					output.url.push(m.media_url_https+'?name=orig')
+				} else {
+					d.duration = Math.floor((m.video_info.duration_millis ?? 0) / 2000)
+					let maxrate = -1
+					let maxurl = ''
+					for (let v of m.video_info.variants) {
+						if (v.content_type === 'video/mp4' &amp;&amp; v.bitrate &gt; maxrate) {
+							maxurl = v.url
+							maxrate = v.bitrate
+						} else if (v.content_type === 'application/x-mpegURL') {
+							r = new Request(v.url)
+							let p =  await r.loadString()
+							if ((pp = p.match(/TYPE=SUBTITLES.+/)?.[0]) &amp;&amp; !pp.includes('auto-generated')) {
+								d.sub = '-i ' + 'https://video.twimg.com' + pp.match(/URI="([^"]+)/)?.[1] + ' -map 0 -map 1 -c:s mov_text -metadata:s:s:0 language=eng'
+							}
+							if (p.includes('TYPE=AUDIO')) {
+								d.m3u = v.url.replace(/\?.*/, '');
+								d.ffmpeg = 1;
+							} else {
+								d.m3u = 'https://video.twimg.com' + p.match(/[,:]BANDWIDTH=\d+.*\n.+/g)?.reduce((b,c) =&gt; b[0] &lt; (bw = parseInt((mm = c.match(/[,:]BANDWIDTH=(\d+).*\n(.+)/))[1])) ? [bw, mm[2]] : b, [0,''])?.[1];
+							}
+						}
+					}
+					output.url.push(typeof d.duration==='number' &amp;&amp; d.duration&gt;1200 &amp;&amp; d.m3u ? 'm3u' : maxurl.replace(/\?.+/, ''));
+					if (m.type === 'animated_gif') {
+						output.hasgif = true
+						let w = d.width
+						let h = d.height
+						if (w &gt; h) {
+							if (w &gt; 1280) {
+								h = Math.trunc(h*640/w)*2
+								w = 1280
+							}
+						} else {
+							if (h &gt; 1280) {
+								w = Math.trunc(w*640/h)*2
+								h = 1280
+							}
+						}
+						d.width = w
+						d.height = h
+					}
+				}
+				output.mediainfo.push(d)
+			}
+		} else {
+			if (space.includes('/i/spaces/') &amp;&amp; !headers['x-twitter-auth-type']) { return {error:{message:"Spaces require login",code:179}} }
+			if (space.includes('pscp.tv')) {
+				r = new Request(space)
+				try {
+					p = await r.loadString()
+					r = new Request('https://proxsee.pscp.tv/api/v2/accessVideoPublic?replay_redirect=false&amp;broadcast_id='+p.match(/pscp:\/\/broadcast\/(\w+)/)[1])
+					p =  await r.loadJSON()
+					if (p.broadcast.available_for_replay &amp;&amp; p.broadcast.state === 'ENDED') {
+						output.url = 'm3u'
+						output.mediainfo = {type:'video', width:p.broadcast.width, height:p.broadcast.height, m3u:p.replay_url}
+					}
+				} catch {}
+			} else {
+				r = new Request(live ? 'https://x.com/i/api/1.1/broadcasts/show.json?ids=' + (live = live.match(/\w+$/)?.[0]) + '&amp;include_events=false' : 'https://x.com/i/api/graphql/NgGZ325iUTdno0iBOZRGOA/AudioSpaceById?variables=%7B%22id%22%3A%22' + space.match(/\w+$/)?.[0] + '%22%2C%22isMetatagsQuery%22%3Atrue%2C%22withReplays%22%3Atrue%2C%22withListeners%22%3Atrue%7D&amp;features=%7B%22spaces_2022_h2_clipping%22%3Atrue%2C%22spaces_2022_h2_spaces_communities%22%3Atrue%2C%22responsive_web_graphql_exclude_directive_enabled%22%3Atrue%2C%22verified_phone_label_enabled%22%3Afalse%2C%22creator_subscriptions_tweet_preview_api_enabled%22%3Atrue%2C%22responsive_web_graphql_skip_user_profile_image_extensions_enabled%22%3Afalse%2C%22tweetypie_unmention_optimization_enabled%22%3Atrue%2C%22responsive_web_edit_tweet_api_enabled%22%3Atrue%2C%22graphql_is_translatable_rweb_tweet_is_translatable_enabled%22%3Atrue%2C%22view_counts_everywhere_api_enabled%22%3Atrue%2C%22longform_notetweets_consumption_enabled%22%3Atrue%2C%22responsive_web_twitter_article_tweet_consumption_enabled%22%3Afalse%2C%22tweet_awards_web_tipping_enabled%22%3Afalse%2C%22freedom_of_speech_not_reach_fetch_enabled%22%3Atrue%2C%22standardized_nudges_misinfo%22%3Atrue%2C%22tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled%22%3Atrue%2C%22responsive_web_graphql_timeline_navigation_enabled%22%3Atrue%2C%22longform_notetweets_rich_text_read_enabled%22%3Atrue%2C%22longform_notetweets_inline_media_enabled%22%3Atrue%2C%22responsive_web_media_download_video_enabled%22%3Afalse%2C%22responsive_web_enhance_cards_enabled%22%3Afalse%7D&amp;fieldToggles=%7B%22withAuxiliaryUserLabels%22%3Afalse%2C%22withArticleRichContentState%22%3Afalse%7D')
+				r.headers = {'x-twitter-active-user':'yes', 'Authorization':'Bearer ' + bearer, ...headers}
+				try {
+					p =  await r.loadJSON()
+					if (live &amp;&amp; (meta = p.broadcasts?.[live])?.available_for_replay || space &amp;&amp; (meta = p.data?.audioSpace?.metadata)?.state === 'Ended' &amp;&amp; meta?.is_space_available_for_replay) {
+						r = new Request('https://x.com/i/api/1.1/live_video_stream/status/' + meta.media_key + '?client=web&amp;use_syndication_guest_id=false&amp;cookie_set_host=twitter.com')
+						r.headers = {'x-twitter-active-user':'yes', 'Authorization':'Bearer ' + bearer, ...headers}
+						p =  await r.loadJSON()
+						output.url = 'm3u'
+						output.mediainfo = {type:'video', width:meta.width, height:meta.height, m3u:(u = p.source?.location).includes('?url=') ? decodeURIComponent(u.match(/\?url=([^&amp;]+)/)[1]) : u}
+						if (!live) { output.space = space }
+					}
+				} catch {}
+			}
+			if ((u = output.mediainfo.m3u) &amp;&amp; !u.includes('/playlist_')) {
+				r = new Request(u)
+				p = await r.loadString()
+				if (p.includes('#EXT-X-STREAM-INF')) {
+					let path = p.match(/#EXT-X-STREAM-INF.+\n.+/g).reduce((a,b) =&gt; a[0] &lt; (w=parseInt(b.match(/BANDWIDTH=(\d+)/)?.[1])) ? [w, b.match(/.+$/)?.[0]] : a, [0,''])[1]
+					output.mediainfo.m3u = u.match(/^\w+:\/\/[^\/]+/)[0] + path
+				}
+			}
+		}
+	}
+	return output
+}
+})().then(o =&gt; process.stdout.write(JSON.stringify(o ?? {})), e =&gt; process.stdout.write(JSON.stringify({error: {message: String(e)}})))
+HIRES_JS
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>CCF0B24C-2DAA-4BE7-9E59-D0F3ABC3C882</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>dk.simonbs.Scriptable.RunScriptInlineIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>A8FA83AB-1578-4869-9826-35FBC16A5006</string>
+				<string>20E436FA-BC4B-4FC5-9704-9D5D4AC0734C</string>
 				<key>script</key>
 				<dict>
 					<key>Value</key>
@@ -5634,6 +6214,19 @@ async function tweetMedia() {
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA85195D-56F5-4373-8440-96CDA756E656</string>
+				<key>UUID</key>
+				<string>A8FA83AB-1578-4869-9826-35FBC16A5006</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.detect.dictionary</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -5721,6 +6314,56 @@ async function tweetMedia() {
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -5757,6 +6400,19 @@ async function tweetMedia() {
 					<key>TeamIdentifier</key>
 					<string>N66CZ3Y3BX</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83A18907-765D-4D5F-9174-29E7901445A9</string>
+				<key>UUID</key>
+				<string>5BEE4DBA-F102-410D-849E-251578EF65A3</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -6195,6 +6851,56 @@ async function tweetMedia() {
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>dk.simonbs.Scriptable.RunScriptInlineIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -6213,6 +6919,19 @@ pref.wait = Date.now() + 9000
 fm.writeString(path, JSON.stringify(pref))
 Safari.open('twitter://')
 Script.complete()</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>472AC04E-D787-40BC-A2F7-AB69477FE9B6</string>
+				<key>UUID</key>
+				<string>E52F4B39-B464-48EB-842C-07B4A51E23B7</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -7264,6 +7983,104 @@ Script.complete()</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>53DF5A9E-76EF-4181-BC9B-EBF1228F6CC5</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -7305,6 +8122,19 @@ Script.complete()</string>
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FD4B72B-2E73-4369-B294-B92B38EA9D9B</string>
+				<key>UUID</key>
+				<string>E82371A5-BFB8-41A2-83D4-80167B38B04E</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -8031,6 +8861,104 @@ Script.complete()</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>9798620F-20E3-4B7D-A1EC-C3BA9F9C9144</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -8072,6 +9000,19 @@ Script.complete()</string>
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C47D7FA7-0000-4750-8963-18925524EDA7</string>
+				<key>UUID</key>
+				<string>7F9B5A1D-9976-4CCC-B30C-CD02868A9547</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -8731,6 +9672,104 @@ Script.complete()</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>8F76A729-F207-4C66-B0E1-A1467F9FD7C5</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -8772,6 +9811,19 @@ Script.complete()</string>
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>94FE1036-D1BB-46EB-A68A-27A2674358A7</string>
+				<key>UUID</key>
+				<string>26444A0E-A30A-47B7-A3D3-E4093919E36A</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -10018,6 +11070,111 @@ rm -f tw_0.mp4</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>D7445E18-2B6A-4E19-A910-5EBA082983AF</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>F8CF5C2D-A213-4BDD-A3B3-8CE9D532B585</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -10041,6 +11198,19 @@ rm -f tw_0.mp4</string>
 				</dict>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9C59637F-2644-4135-BF63-3E0C62387AC9</string>
+				<key>UUID</key>
+				<string>4003275D-B4F5-42EA-B076-2E62ACBEFF6D</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -10116,6 +11286,111 @@ rm -f tw_0.mp4</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>D7445E18-2B6A-4E19-A910-5EBA082983AF</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>73227449-0562-4F52-BBB5-D899A01CF078</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -10157,6 +11432,19 @@ rm -f tw_0.mp4</string>
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FA081161-87A3-401D-8345-3CAE1DEBF9BE</string>
+				<key>UUID</key>
+				<string>C42CF572-3432-4BC5-9105-2029946E49E6</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -10540,6 +11828,56 @@ rm -f tw_0.mp4</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -10556,6 +11894,19 @@ rm -f tw_0.mp4</string>
 					<key>TeamIdentifier</key>
 					<string>VG8Z23C8YL</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>A06A2749-0833-4849-8E72-1E589657D613</string>
+				<key>UUID</key>
+				<string>8B367A00-6ADC-4B68-A0DC-36AED6F1D673</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -10695,11 +12046,123 @@ rm -f tw_0.mp4</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.gettext</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>7484EEF6-6712-44E6-985F-A6182321306D</string>
+				<string>AFE892E1-6112-4765-AD6C-B65B6960F047</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{26, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>CoercionItemClass</key>
+										<string>WFDictionaryContentItem</string>
+										<key>Type</key>
+										<string>WFCoercionVariableAggrandizement</string>
+									</dict>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>m3u</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>OutputName</key>
+								<string>mediainfo</string>
+								<key>OutputUUID</key>
+								<string>11323C28-BD1B-4A9C-AFBA-3F9741618186</string>
+								<key>Type</key>
+								<string>ActionOutput</string>
+							</dict>
+							<key>{28, 1}</key>
+							<dict>
+								<key>OutputName</key>
+								<string>sub</string>
+								<key>OutputUUID</key>
+								<string>76C73B96-01AB-4557-A239-61F9437820CF</string>
+								<key>Type</key>
+								<string>ActionOutput</string>
+							</dict>
+							<key>{44, 1}</key>
+							<dict>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>Repeat Index 2</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string>ffmpeg -v error -stats -i ￼ ￼ -c copy -y tw_￼.mp4</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>AC687A5F-DB1F-4594-85C2-186F509C35FF</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -10756,6 +12219,19 @@ ffmpeg -v error -stats -protocol_whitelist file,tls,tcp,https,crypto -i tw_1.m3u
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>7FEFBF9A-EAA5-4FAF-83F6-BA0FA8C42812</string>
+				<key>UUID</key>
+				<string>7484EEF6-6712-44E6-985F-A6182321306D</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -10929,6 +12405,111 @@ open shortcuts:</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>9C132638-6A6E-4ED8-A786-C76D28E9A825</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>B43052B8-DF16-4CFA-A38B-CDF3E37FF4EF</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -10952,6 +12533,19 @@ open shortcuts:</string>
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9AF9FAEA-3FAE-4914-83D6-8F1A8BECDC30</string>
+				<key>UUID</key>
+				<string>165EFC56-09E2-4DA1-9215-D5DFD8546103</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -11051,9 +12645,72 @@ open shortcuts:</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.waittoreturn</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict/>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B4A27472-3397-49EA-903B-3B5B329F1FDB</string>
+				<key>UUID</key>
+				<string>B07E0DD8-2CCC-49A7-93FE-FBEB0A11C17E</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
@@ -13792,6 +15449,56 @@ open shortcuts:</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -13808,6 +15515,19 @@ open shortcuts:</string>
 					<key>TeamIdentifier</key>
 					<string>VG8Z23C8YL</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>B8621F14-548E-47FD-931F-63BE263F43FF</string>
+				<key>UUID</key>
+				<string>81BAA50A-7FA2-4635-B4CC-339A0C302B90</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -14316,6 +16036,111 @@ echo</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Updated Text</string>
+						<key>OutputUUID</key>
+						<string>87CD81BB-9F60-4AE5-A955-98C3730BED3C</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>229E7D0A-38AE-4565-800E-0EE9F809CBC7</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -14349,6 +16174,19 @@ echo</string>
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>8B85033E-FB4D-4BAC-B587-FF0E4DA32EC6</string>
+				<key>UUID</key>
+				<string>E7A6ABE4-5736-4437-A1B9-C57023FD1492</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -16780,6 +18618,111 @@ rm -f tw_done*
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>FAAA8634-9FDE-47BC-92B2-1DD689DA3557</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>F8325CBF-ED86-4AE6-BBF7-C0CD1D046459</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -16805,6 +18748,19 @@ rm -f tw_done*
 				</dict>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>79F5ECA0-16D7-4A8E-A7E1-A6CB8CEB31D5</string>
+				<key>UUID</key>
+				<string>2CF583E3-83CE-439A-9FAF-653F216C81A4</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -16882,6 +18838,111 @@ rm -f tw_done*
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>FAAA8634-9FDE-47BC-92B2-1DD689DA3557</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>87A3AA3C-6B74-4D78-B11D-466C30E7A2E3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -16923,6 +18984,19 @@ rm -f tw_done*
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C7A03B9E-5B7C-4343-AF01-6A38C8850035</string>
+				<key>UUID</key>
+				<string>A308DC46-5A67-4CDD-9C14-9C24DE3B67C5</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -17480,6 +19554,85 @@ rm -f tw_done*
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+rm -f "$D"/tw_*</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>DE93D8EF-A82F-4931-9F43-D250AEF9F351</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -17493,6 +19646,19 @@ rm -f tw_done*
 				<string>rm -f ~/Documents/tw_*</string>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>FC47EFD3-1F01-40BD-9647-95523A13FB35</string>
+				<key>UUID</key>
+				<string>97CC1F2B-5B4F-4ACC-ADD3-E75AD3F79AC2</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -18893,6 +21059,104 @@ rm -f tw_done*
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>8CC06745-75B3-4657-BCCA-D9E047E717BF</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -18934,6 +21198,19 @@ rm -f tw_done*
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>2A756D55-7BC6-4CA0-8D9E-851104F3DC47</string>
+				<key>UUID</key>
+				<string>9E4F515B-F53E-45AB-8AA0-D454FB3BF6E3</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -19549,6 +21826,104 @@ Select Album to Save Media:
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>9EFAA68A-6611-4236-A40B-70D5DAD81E8C</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -19590,6 +21965,19 @@ Select Album to Save Media:
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>336C1C0E-024D-4D3D-9826-7619A64A62A6</string>
+				<key>UUID</key>
+				<string>BABB0F65-6175-42D6-A49D-389D63D3AA8E</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -23252,6 +25640,104 @@ Select Album to Save Media:
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{490, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+cd "$D" &amp;&amp; rm -f "￼"</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>7E47F46F-5347-4A53-9A34-8AA9F5288A35</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -23293,6 +25779,19 @@ Select Album to Save Media:
 				</array>
 				<key>openWindow</key>
 				<string>close</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>48B425A6-EA9C-420E-AB08-F74A78165877</string>
+				<key>UUID</key>
+				<string>82246C6B-2205-414C-BEA6-A6CC664891BE</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -23518,6 +26017,69 @@ Select Album to Save Media:
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.alert</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFAlertActionCancelButtonShown</key>
+				<false/>
+				<key>WFAlertActionMessage</key>
+				<string>The Mac version downloads public tweets only, without logging in.</string>
+				<key>WFAlertActionTitle</key>
+				<string>Not available on Mac</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>dk.simonbs.Scriptable.RunScriptInlineIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -23539,6 +26101,19 @@ pref.wait = Date.now() + 9000
 fm.writeString(path, JSON.stringify(pref))
 Safari.open('twitter://')
 Script.complete()</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>3284D2DE-3DF6-4B7F-ACC5-3F25C4909EB7</string>
+				<key>UUID</key>
+				<string>332A903C-EA3F-4D32-9F63-175E971F4533</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -23643,6 +26218,56 @@ Script.complete()</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>dk.simonbs.Scriptable.RunScriptInlineIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -23651,7 +26276,7 @@ Script.complete()</string>
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>E4894CE0-CECF-491B-8C5A-210F04B95F30</string>
+				<string>33681695-516F-4413-AEC6-2361D66F5AB1</string>
 				<key>script</key>
 				<string>let fm = FileManager.local()
 let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
@@ -23673,6 +26298,19 @@ if (d.auth_token) {
 	if (p) return {accounts: p}
 }
 return {}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>DA2948AA-6AEE-4921-B0B3-EC3EA1641EB1</string>
+				<key>UUID</key>
+				<string>E4894CE0-CECF-491B-8C5A-210F04B95F30</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -24889,6 +27527,74 @@ return {}</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>PropertyName</key>
+									<string>Device Type</string>
+									<key>Type</key>
+									<string>WFPropertyVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>DeviceDetails</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.openapp</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFAppIdentifier</key>
+				<string>com.apple.Photos</string>
+				<key>WFSelectedApp</key>
+				<dict>
+					<key>BundleIdentifier</key>
+					<string>com.apple.Photos</string>
+					<key>Name</key>
+					<string>Photos</string>
+					<key>TeamIdentifier</key>
+					<string>0000000000</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -24905,6 +27611,19 @@ return {}</string>
 					<key>TeamIdentifier</key>
 					<string>0000000000</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>61AFBC5B-DBF9-4E22-BF18-2CD0ADAC4BC0</string>
+				<key>UUID</key>
+				<string>0AE9BBE0-95B5-4930-9D21-A32A68DBFB47</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
