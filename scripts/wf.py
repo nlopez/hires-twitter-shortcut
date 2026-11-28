@@ -1,6 +1,7 @@
 """Helpers for reading and editing Shortcuts workflow plists."""
 
 import copy
+import itertools
 import uuid
 from pathlib import Path
 
@@ -21,8 +22,13 @@ HAS_ANY_VALUE = 100
 DOES_NOT_HAVE_ANY_VALUE = 101
 
 
+# UUIDs come from a counter so that generating twice gives the same plist.
+_UUID_NAMESPACE = uuid.UUID("6f1c2b7e-3a59-4d0e-9c41-000000000000")
+_uuid_counter = itertools.count()
+
+
 def new_uuid():
-    return str(uuid.uuid4()).upper()
+    return str(uuid.uuid5(_UUID_NAMESPACE, str(next(_uuid_counter)))).upper()
 
 
 def u16len(s):
