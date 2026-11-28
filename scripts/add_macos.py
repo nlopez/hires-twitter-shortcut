@@ -124,9 +124,16 @@ def transform(wf):
     )
     sc.wrap(759, 760, [photos])
 
-    # Menu: Scriptable lists logged-in accounts. The Mac version is guest-only.
+    # Menu: Scriptable lists logged-in accounts. The Mac version is guest-only,
+    # so it returns an empty dictionary. The next actions read [wait] and
+    # [accounts] from it, and an empty branch would hand them an unrelated value.
     sc.expect(718, SCRIPTABLE, "account/multi/list.json")
-    sc.wrap(718, 719, [], keep_output=True)
+    no_accounts = action(
+        "is.workflow.actions.dictionary",
+        UUID=new_uuid(),
+        WFItems={"Value": {"WFDictionaryFieldValueItems": []}, "WFSerializationType": "WFDictionaryFieldValue"},
+    )
+    sc.wrap(718, 719, [no_accounts], keep_output=True)
 
     # Account switching needs Scriptable's web view login.
     sc.expect(713, SCRIPTABLE, "account/switch")
