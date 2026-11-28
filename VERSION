@@ -1,0 +1,3 @@
+2026-11-28 v5.7.9-mac.1
+  • Runs on macOS: Node.js and ffmpeg replace Scriptable and a-Shell
+  • Updates come from github.com/nlopez/hires-twitter-shortcut

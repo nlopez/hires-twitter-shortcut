@@ -13,7 +13,9 @@
 				<string>Download media from public/private/circle/community tweets at the highest quality, save to Photos or Files or share.
 2026-04-15 	v5.7.9
 https://routinehub.co/user/gluebyte
-https://bsky.app/profile/gluebyte.bsky.social</string>
+https://bsky.app/profile/gluebyte.bsky.social
+
+macOS version and updates: https://github.com/nlopez/hires-twitter-shortcut</string>
 			</dict>
 		</dict>
 		<dict>
@@ -22,7 +24,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>A6548AED-BFBE-4550-B170-51EAEDE39694</string>
+				<string>1D2CBB31-C631-4AF9-A03E-6ED4BB41A8BA</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -64,7 +66,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 						<key>OutputName</key>
 						<string>Text</string>
 						<key>OutputUUID</key>
-						<string>A6548AED-BFBE-4550-B170-51EAEDE39694</string>
+						<string>1D2CBB31-C631-4AF9-A03E-6ED4BB41A8BA</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -113,7 +115,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 												<key>Value</key>
 												<dict>
 													<key>string</key>
-													<string>2026-04-15</string>
+													<string>2026-11-28 v5.7.9-mac.1</string>
 												</dict>
 												<key>WFSerializationType</key>
 												<string>WFTextTokenString</string>
@@ -1352,7 +1354,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 												<key>Value</key>
 												<dict>
 													<key>string</key>
-													<string>🌏  Go to RoutineHub</string>
+													<string>🌏  Go to GitHub</string>
 												</dict>
 												<key>WFSerializationType</key>
 												<string>WFTextTokenString</string>
@@ -1672,7 +1674,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 												<key>Value</key>
 												<dict>
 													<key>string</key>
-													<string>https://routinehub.co/shortcut/7912/</string>
+													<string>https://github.com/nlopez/hires-twitter-shortcut</string>
 												</dict>
 												<key>WFSerializationType</key>
 												<string>WFTextTokenString</string>
@@ -2634,6 +2636,30 @@ No Twitter link in clipboard.
 												<string>WFDictionaryFieldValue</string>
 											</dict>
 										</dict>
+										<dict>
+											<key>WFItemType</key>
+											<integer>0</integer>
+											<key>WFKey</key>
+											<dict>
+												<key>Value</key>
+												<dict>
+													<key>string</key>
+													<string>upstreampage</string>
+												</dict>
+												<key>WFSerializationType</key>
+												<string>WFTextTokenString</string>
+											</dict>
+											<key>WFValue</key>
+											<dict>
+												<key>Value</key>
+												<dict>
+													<key>string</key>
+													<string>https://routinehub.co/shortcut/7912/</string>
+												</dict>
+												<key>WFSerializationType</key>
+												<string>WFTextTokenString</string>
+											</dict>
+										</dict>
 									</array>
 								</dict>
 								<key>WFSerializationType</key>
@@ -2833,11 +2859,95 @@ No Twitter link in clipboard.
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>563CB581-BC5D-4009-B69D-6BCFE9AD0495</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>menu</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>563CB581-BC5D-4009-B69D-6BCFE9AD0495</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>state</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>AD26F41A-F365-40FD-990D-0DCE327B4743</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>x</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>AD26F41A-F365-40FD-990D-0DCE327B4743</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
+				<string>97567DE3-9F96-44C8-87DC-A7C7D9575208</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -2899,7 +3009,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>22DB92FD-EB44-4BA7-9142-F0A321A88772</string>
+				<string>92D7BC1C-4865-4D97-AEC3-C6FBCE054897</string>
 			</dict>
 		</dict>
 		<dict>
@@ -2908,7 +3018,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>FA117DF8-5B4E-40EA-B29C-5079AFC3D219</string>
+				<string>B9D5C0A1-67D9-4E95-A827-567A2F24352B</string>
 				<key>WFFile</key>
 				<dict>
 					<key>displayName</key>
@@ -2935,7 +3045,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>3EB25F48-1568-4482-B5F6-FD098FC4705D</string>
+				<string>8014C007-6CAA-420E-B946-BC29B7AF02BD</string>
 				<key>WFFile</key>
 				<dict>
 					<key>Value</key>
@@ -2943,7 +3053,7 @@ rm -f "$D"/tw_*</string>
 						<key>OutputName</key>
 						<string>Folder</string>
 						<key>OutputUUID</key>
-						<string>FA117DF8-5B4E-40EA-B29C-5079AFC3D219</string>
+						<string>B9D5C0A1-67D9-4E95-A827-567A2F24352B</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -2964,7 +3074,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
+				<string>97567DE3-9F96-44C8-87DC-A7C7D9575208</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -3119,7 +3229,7 @@ If already installed, open it once</string>
 				<key>GroupingIdentifier</key>
 				<string>D9B0B554-EE5E-4663-8DE5-A9D9F7622102</string>
 				<key>UUID</key>
-				<string>A002F78A-F481-4E29-BEE8-918A6A65B918</string>
+				<string>1F5548DC-71B2-4B5B-87CA-08F829DCA4BF</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -3130,7 +3240,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
+				<string>97567DE3-9F96-44C8-87DC-A7C7D9575208</string>
 				<key>UUID</key>
 				<string>7BD70D8D-9875-4DA2-A256-827296E996B8</string>
 				<key>WFControlFlowMode</key>
@@ -3592,6 +3702,25 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>F502183C-1B02-4601-9C11-081276B4A64F</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>download</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -3599,25 +3728,18 @@ If already installed, open it once</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>download</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>F502183C-1B02-4601-9C11-081276B4A64F</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -3976,7 +4098,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<string>2DDBE1AC-0751-4A38-9C3E-FEC1B5519A55</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -4017,7 +4139,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>09533F99-BABE-49E8-840B-6384BF42F71D</string>
+				<string>FF97F986-2FE2-4774-B552-1DCAB1CD7B60</string>
 				<key>WFInput</key>
 				<dict>
 					<key>Value</key>
@@ -4067,7 +4189,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>10C0E585-EFA0-470B-A87B-74602AA592F5</string>
+				<string>C290F25A-A510-41D1-B0DD-224BB51497C9</string>
 				<key>WFAskWhereToSave</key>
 				<false/>
 				<key>WFFileDestinationPath</key>
@@ -4093,7 +4215,7 @@ If already installed, open it once</string>
 						<key>OutputName</key>
 						<string>Renamed Item</string>
 						<key>OutputUUID</key>
-						<string>09533F99-BABE-49E8-840B-6384BF42F71D</string>
+						<string>FF97F986-2FE2-4774-B552-1DCAB1CD7B60</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -4110,7 +4232,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<string>2DDBE1AC-0751-4A38-9C3E-FEC1B5519A55</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -4189,9 +4311,9 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<string>2DDBE1AC-0751-4A38-9C3E-FEC1B5519A55</string>
 				<key>UUID</key>
-				<string>5B430BEA-E5AD-4CF0-B960-AE2926CED016</string>
+				<string>7067AA65-2901-44AA-9BE5-DB389D01EB5F</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -4611,6 +4733,15 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>Preferences v1 → v2: insert an option (default 2) before the last three.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -4700,6 +4831,15 @@ If already installed, open it once</string>
 				<string>B4F9D612-E204-4863-B6D1-672836F45CA0</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>Preferences v2 → v3: insert GIF quality as option 2 (default 3, ask).</string>
 			</dict>
 		</dict>
 		<dict>
@@ -4797,6 +4937,15 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>Preferences v3 → v4: insert Media Date before the last option (default 2, off).</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -4886,6 +5035,15 @@ If already installed, open it once</string>
 				<string>BE88263E-FFCD-4473-B2CC-6998DC8B2B03</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>Preferences v4 → v5: Media Date 2 (off) becomes 3 (ask).</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5193,7 +5351,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
+				<string>BEF50AC3-8729-45B2-AB97-5B8F6F52E447</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -5274,7 +5432,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>8263436A-C72C-4FC3-BA4A-AF4B0471C3A5</string>
+				<string>F51685B3-228A-40F6-BBAE-24026E6E49B8</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5283,7 +5441,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
+				<string>BEF50AC3-8729-45B2-AB97-5B8F6F52E447</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -5339,9 +5497,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
+				<string>BEF50AC3-8729-45B2-AB97-5B8F6F52E447</string>
 				<key>UUID</key>
-				<string>790F90BE-B3A3-4D9B-91D4-A51C21B0F2BD</string>
+				<string>2DBD9F3F-53A5-4708-B0F9-896F17872A69</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -5588,6 +5746,25 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>3D4F9FBD-E7BA-4888-8D0D-A954F375AA9F</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>settings</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -5595,31 +5772,18 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>CoercionItemClass</key>
-								<string>WFDictionaryContentItem</string>
-								<key>Type</key>
-								<string>WFCoercionVariableAggrandizement</string>
-							</dict>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>settings</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>3D4F9FBD-E7BA-4888-8D0D-A954F375AA9F</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5689,6 +5853,23 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>State machine: $state
+menu      Show the main menu, then go to the chosen state. Initial state when there is no tweet URL.
+download  Download the tweet's media. Initial state when there is a tweet URL. Leaves for quit, or account after a login error.
+settings  Show the settings menu. Back goes to download if there is a tweet URL, otherwise menu.
+account   Open the x.com login page and stop.
+getlink   Run again with a tweet URL from the clipboard.
+contact   Open the shortcut page.
+contact2  Open the author's Bluesky page.
+quit      Stop. The loop runs at most 20 times.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.repeat.count</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -5721,34 +5902,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>WFCondition</key>
 				<integer>5</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>quit</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>quit</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -5771,7 +5925,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -5791,34 +5945,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>download</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>download</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -5841,7 +5968,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -5862,6 +5989,25 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>87827766-E6B8-434E-B356-C3A2A059365C</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>quit</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -5869,25 +6015,18 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>quit</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>87827766-E6B8-434E-B356-C3A2A059365C</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5896,7 +6035,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
+				<string>0E159162-82F6-4675-86F4-78941AAC0BD6</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -5944,7 +6083,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{2636, 1}</key>
+							<key>{3007, 1}</key>
 							<dict>
 								<key>OutputName</key>
 								<string>ID</string>
@@ -5953,7 +6092,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
-							<key>{2655, 1}</key>
+							<key>{3026, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -6014,6 +6153,11 @@ const FileManager = {
 	}),
 };
 (async () =&gt; {
+// Persistent state in Scriptable's twitter.json:
+//   wait      Login cooldown. The login scripts set it to now + 9 s after opening the
+//             x.com login page. While it is in the future, this returns {wait: seconds}
+//             and the shortcut sleeps, then runs itself again.
+//   enupdate  Time of the last update check. Checks run at most every 22 hours.
 let id = '￼'
 let shortcut = '￼'
 let fm = FileManager.local()
@@ -6034,10 +6178,11 @@ return {...o1, ...o2}
 async function updateCheck() {
 	let output = {}
 	if ((d = Date.now()) &gt; (pref.enupdate ?? 0) + 79200000) { // 22 hr
-		let r = new Request('https://update.gluebyte.workers.dev/?id=' + shortcut)
+		let r = new Request('https://raw.githubusercontent.com/nlopez/hires-twitter-shortcut/main/VERSION')
 		r.timeoutInterval = 3
 		try {
-			output.version = await r.loadString()
+			let body = await r.loadString()
+			if (r.response.statusCode === 200) output.version = body
 			pref.enupdate = d
 			try { fm.writeString(path, JSON.stringify(pref)) } catch { return {init:1} }
 		} catch {}
@@ -6200,7 +6345,7 @@ HIRES_JS
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>1044DA06-7444-474D-8326-A2EDCB244E9F</string>
+				<string>607213C3-3509-44DE-B739-A7987F62511E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -6209,7 +6354,7 @@ HIRES_JS
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
+				<string>0E159162-82F6-4675-86F4-78941AAC0BD6</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6222,14 +6367,14 @@ HIRES_JS
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>78FA8164-B3B1-420A-9E6C-8230AD834A38</string>
+				<string>BF4B0ABE-F1E2-47AE-BEB6-14E77EAB0337</string>
 				<key>script</key>
 				<dict>
 					<key>Value</key>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{10, 1}</key>
+							<key>{381, 1}</key>
 							<dict>
 								<key>OutputName</key>
 								<string>ID</string>
@@ -6238,7 +6383,7 @@ HIRES_JS
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
-							<key>{29, 1}</key>
+							<key>{400, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -6256,7 +6401,12 @@ HIRES_JS
 							</dict>
 						</dict>
 						<key>string</key>
-						<string>let id = '￼'
+						<string>// Persistent state in Scriptable's twitter.json:
+//   wait      Login cooldown. The login scripts set it to now + 9 s after opening the
+//             x.com login page. While it is in the future, this returns {wait: seconds}
+//             and the shortcut sleeps, then runs itself again.
+//   enupdate  Time of the last update check. Checks run at most every 22 hours.
+let id = '￼'
 let shortcut = '￼'
 let fm = FileManager.local()
 let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
@@ -6276,10 +6426,11 @@ return {...o1, ...o2}
 async function updateCheck() {
 	let output = {}
 	if ((d = Date.now()) &gt; (pref.enupdate ?? 0) + 79200000) { // 22 hr
-		let r = new Request('https://update.gluebyte.workers.dev/?id=' + shortcut)
+		let r = new Request('https://raw.githubusercontent.com/nlopez/hires-twitter-shortcut/main/VERSION')
 		r.timeoutInterval = 3
 		try {
-			output.version = await r.loadString()
+			let body = await r.loadString()
+			if (r.response.statusCode === 200) output.version = body
 			pref.enupdate = d
 			try { fm.writeString(path, JSON.stringify(pref)) } catch { return {init:1} }
 		} catch {}
@@ -6444,7 +6595,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
+				<string>0E159162-82F6-4675-86F4-78941AAC0BD6</string>
 				<key>UUID</key>
 				<string>A8FA83AB-1578-4869-9826-35FBC16A5006</string>
 				<key>WFControlFlowMode</key>
@@ -6544,7 +6695,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
+				<string>64A8ECEF-3AB2-4801-8965-EF9FB1A97985</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -6585,7 +6736,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
+				<string>64A8ECEF-3AB2-4801-8965-EF9FB1A97985</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6636,9 +6787,9 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
+				<string>64A8ECEF-3AB2-4801-8965-EF9FB1A97985</string>
 				<key>UUID</key>
-				<string>B59CC3D8-0806-4FCF-A077-302785412E5B</string>
+				<string>813FDE02-AD50-4280-9A9E-62D409A58963</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -6692,6 +6843,16 @@ async function tweetMedia() {
 				<string>7E2E01FC-8E75-4F70-BEB3-1C1B3530DD73</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>Login cooldown
+After opening the x.com login page, the login script stores wait = now + 9 s in Scriptable's twitter.json. While that time is in the future, the lookup returns {wait: seconds}; the shortcut sleeps that long and runs itself again with the same URL.</string>
 			</dict>
 		</dict>
 		<dict>
@@ -7083,7 +7244,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
+				<string>2F5FB6A5-8C92-4A9D-BE39-3A67CD33522B</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -7124,7 +7285,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
+				<string>2F5FB6A5-8C92-4A9D-BE39-3A67CD33522B</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -7157,9 +7318,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
+				<string>2F5FB6A5-8C92-4A9D-BE39-3A67CD33522B</string>
 				<key>UUID</key>
-				<string>98523C86-5420-43C9-8DD7-C112C4FD2537</string>
+				<string>FE393BAB-7852-4DA2-8F90-B608EE7B5AF8</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -7264,6 +7425,25 @@ Script.complete()</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>504C493D-3974-44E2-AC51-055A5DC3533A</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>account</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -7271,25 +7451,18 @@ Script.complete()</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>account</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>504C493D-3974-44E2-AC51-055A5DC3533A</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -8217,7 +8390,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
+				<string>85DEBFB4-0A27-42AC-BADF-ABF93E022554</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -8298,7 +8471,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>576A3325-DB4F-48C1-91E0-EBFCA3A5237F</string>
+				<string>DDE66C66-44B1-4925-A459-9263E2FC79C6</string>
 			</dict>
 		</dict>
 		<dict>
@@ -8307,7 +8480,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
+				<string>85DEBFB4-0A27-42AC-BADF-ABF93E022554</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -8363,9 +8536,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
+				<string>85DEBFB4-0A27-42AC-BADF-ABF93E022554</string>
 				<key>UUID</key>
-				<string>78B7F46A-E286-4F6C-9A02-9CD3C4785B53</string>
+				<string>2F2AF7ED-6D5F-4565-AE72-25CCF997596A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -9098,7 +9271,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
+				<string>DD5C39FF-27A5-4219-B904-95C1F50A9E36</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -9179,7 +9352,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>C19723B1-A94B-4F48-80A4-FA7462A2D6DF</string>
+				<string>4628ECCE-B7C7-462C-83D0-AF10BB77E185</string>
 			</dict>
 		</dict>
 		<dict>
@@ -9188,7 +9361,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
+				<string>DD5C39FF-27A5-4219-B904-95C1F50A9E36</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -9244,9 +9417,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
+				<string>DD5C39FF-27A5-4219-B904-95C1F50A9E36</string>
 				<key>UUID</key>
-				<string>CFE9AE97-3269-45C6-A1EE-1F863C8D4CD7</string>
+				<string>AB034309-54CF-439F-84C7-7EE690341E79</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -9912,7 +10085,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
+				<string>C7BFBB49-EBAF-4D36-A0B8-189CBE7B5EA6</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -9993,7 +10166,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>72D2C2C6-8DA8-4A90-96AF-82EDDFE4BEBE</string>
+				<string>4E1BD71D-358B-49A2-99D7-E2E4DDA6A8C3</string>
 			</dict>
 		</dict>
 		<dict>
@@ -10002,7 +10175,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
+				<string>C7BFBB49-EBAF-4D36-A0B8-189CBE7B5EA6</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -10058,9 +10231,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
+				<string>C7BFBB49-EBAF-4D36-A0B8-189CBE7B5EA6</string>
 				<key>UUID</key>
-				<string>35E24E77-257F-4AC3-9C81-FF5EFBB084B5</string>
+				<string>3D11F49C-8BCF-4011-B668-BA0403C2BEEF</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11252,6 +11425,114 @@ rm -f tw_0.mp4</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
+				<string>13B115E0-7236-498F-ACFC-C9C4E9F63BA9</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
+									<key>Type</key>
+									<string>WFCoercionVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>D7445E18-2B6A-4E19-A910-5EBA082983AF</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>05C9ABBA-BDB9-4C49-8AA1-95019875E58D</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>13B115E0-7236-498F-ACFC-C9C4E9F63BA9</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
 				<string>8D41EC26-5375-4AAC-96D2-FBFD1E7B19A7</string>
 				<key>WFCondition</key>
 				<integer>0</integer>
@@ -11309,114 +11590,6 @@ rm -f tw_0.mp4</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFConditionalActionString</key>
-				<string>Mac</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFStringContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>hiresDevice</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.runshellscript</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>Input</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Text</string>
-						<key>OutputUUID</key>
-						<string>D7445E18-2B6A-4E19-A910-5EBA082983AF</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>InputMode</key>
-				<string>to stdin</string>
-				<key>Script</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>string</key>
-						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
-export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
-# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
-export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
-mkdir -p "$D"
-# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
-# a-Shell's ~/Documents folder and built-ins.
-cd "$D" || exit 0
-if ! command -v ffmpeg &gt;/dev/null; then
-	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
-	exit 0
-fi
-hideKeyboard() { :; }
-clear() { :; }
-cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
-eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
-exit 0
-</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
-				<key>Shell</key>
-				<string>/bin/bash</string>
-				<key>UUID</key>
-				<string>AEC066BC-1FBD-456B-92E0-5206EC748111</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -11448,19 +11621,6 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
-				<key>UUID</key>
-				<string>B8F2A103-BDC5-422E-899D-1ADFAB2C4EA3</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
 				<string>8D41EC26-5375-4AAC-96D2-FBFD1E7B19A7</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
@@ -11468,32 +11628,21 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
+			<string>is.workflow.actions.gettext</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>WFInput</key>
+				<key>UUID</key>
+				<string>56B151C2-414E-400B-9E42-CC8D24408BA5</string>
+				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>true</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<key>string</key>
+						<string>away</string>
 					</dict>
 					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
+					<string>WFTextTokenString</string>
 				</dict>
-				<key>WFVariableName</key>
-				<string>shell</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11502,136 +11651,21 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>1</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFConditionalActionString</key>
-				<string>Mac</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFStringContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>hiresDevice</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.runshellscript</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>Input</key>
 				<dict>
 					<key>Value</key>
 					<dict>
 						<key>OutputName</key>
 						<string>Text</string>
 						<key>OutputUUID</key>
-						<string>D7445E18-2B6A-4E19-A910-5EBA082983AF</string>
+						<string>56B151C2-414E-400B-9E42-CC8D24408BA5</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
-				<key>InputMode</key>
-				<string>to stdin</string>
-				<key>Script</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>string</key>
-						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
-export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
-# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
-export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
-mkdir -p "$D"
-# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
-# a-Shell's ~/Documents folder and built-ins.
-cd "$D" || exit 0
-if ! command -v ffmpeg &gt;/dev/null; then
-	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
-	exit 0
-fi
-hideKeyboard() { :; }
-clear() { :; }
-cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
-eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
-exit 0
-</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
-				<key>Shell</key>
-				<string>/bin/bash</string>
-				<key>UUID</key>
-				<string>465D94D2-8460-4781-A036-B24DC2A98283</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
+				<key>WFVariableName</key>
+				<string>foreground</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11681,15 +11715,12 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
+			<string>is.workflow.actions.comment</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>GroupingIdentifier</key>
-				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
-				<key>UUID</key>
-				<string>65F786F6-4CCE-42EE-AD30-3F18129C395A</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
+				<key>WFCommentActionText</key>
+				<string>a-Shell handoff ($handoffMarker)
+The command touches tw_begin&lt;random&gt; when it starts and tw_done&lt;random&gt; when it finishes. The shortcut polls the a-Shell folder for those files every half second; $handoffMarker is empty until the file appears. The Mac runs the command directly and skips this.</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11698,7 +11729,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11738,7 +11769,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>handoffMarker</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -11783,7 +11814,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>handoffMarker</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -11867,7 +11898,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11946,6 +11977,19 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>13B115E0-7236-498F-ACFC-C9C4E9F63BA9</string>
+				<key>UUID</key>
+				<string>CFFDEE4D-8B6E-42AF-8443-7FEB6FBE6583</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.documentpicker.open</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -12013,32 +12057,21 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
+			<string>is.workflow.actions.gettext</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>WFInput</key>
+				<key>UUID</key>
+				<string>6D88F4A8-7E70-4F9C-89BF-3238071D6D42</string>
+				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>true</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<key>string</key>
+						<string>away</string>
 					</dict>
 					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
+					<string>WFTextTokenString</string>
 				</dict>
-				<key>WFVariableName</key>
-				<string>shell</string>
 			</dict>
 		</dict>
 		<dict>
@@ -12050,25 +12083,18 @@ exit 0
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>1</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>6D88F4A8-7E70-4F9C-89BF-3238071D6D42</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>switched</string>
+				<string>foreground</string>
 			</dict>
 		</dict>
 		<dict>
@@ -12077,7 +12103,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
+				<string>2A0F1F13-200F-46A4-BCDB-A567E9AD237A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12118,7 +12144,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
+				<string>2A0F1F13-200F-46A4-BCDB-A567E9AD237A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12149,9 +12175,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
+				<string>2A0F1F13-200F-46A4-BCDB-A567E9AD237A</string>
 				<key>UUID</key>
-				<string>B82555FC-C9B2-4B8F-B733-7979B8AA628C</string>
+				<string>490106EE-3D78-4E5A-BBC4-4E6A283D84A7</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -12297,7 +12323,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
+				<string>EE90F300-208B-4973-8B7D-AEA3B2EAC8D1</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12338,7 +12364,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>CB7C4B35-7E0E-447A-B3B9-24160BE10A8E</string>
+				<string>ECA4E953-15A4-4E80-9B9F-CB30E45FC6F5</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12400,7 +12426,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
+				<string>EE90F300-208B-4973-8B7D-AEA3B2EAC8D1</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12411,7 +12437,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>AC0BD66A-05BD-47A6-B17F-75C0CD6403A7</string>
+				<string>C11B32D2-8EDE-426C-ACDA-90FA00954900</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12476,7 +12502,7 @@ ffmpeg -v error -stats -protocol_whitelist file,tls,tcp,https,crypto -i tw_1.m3u
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
+				<string>EE90F300-208B-4973-8B7D-AEA3B2EAC8D1</string>
 				<key>UUID</key>
 				<string>7484EEF6-6712-44E6-985F-A6182321306D</string>
 				<key>WFControlFlowMode</key>
@@ -12558,6 +12584,114 @@ open shortcuts:</string>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
 				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C637EB48-DFC0-4FE9-9408-C63031FC0C62</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
+									<key>Type</key>
+									<string>WFCoercionVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>9C132638-6A6E-4ED8-A786-C76D28E9A825</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>50E66D6A-7BFF-4DF0-B306-A965328FC2E4</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C637EB48-DFC0-4FE9-9408-C63031FC0C62</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -12654,114 +12788,6 @@ open shortcuts:</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFConditionalActionString</key>
-				<string>Mac</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFStringContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>hiresDevice</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.runshellscript</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>Input</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Text</string>
-						<key>OutputUUID</key>
-						<string>9C132638-6A6E-4ED8-A786-C76D28E9A825</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>InputMode</key>
-				<string>to stdin</string>
-				<key>Script</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>string</key>
-						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
-export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
-# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
-export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
-mkdir -p "$D"
-# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
-# a-Shell's ~/Documents folder and built-ins.
-cd "$D" || exit 0
-if ! command -v ffmpeg &gt;/dev/null; then
-	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
-	exit 0
-fi
-hideKeyboard() { :; }
-clear() { :; }
-cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
-eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
-exit 0
-</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
-				<key>Shell</key>
-				<string>/bin/bash</string>
-				<key>UUID</key>
-				<string>D58729FE-2D22-42C4-B228-6F2FE1BD5686</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -12785,19 +12811,6 @@ exit 0
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
-				<key>UUID</key>
-				<string>EDC13D32-9730-49FF-8E15-104F0800F35B</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -12901,7 +12914,20 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
+				<string>C637EB48-DFC0-4FE9-9408-C63031FC0C62</string>
+				<key>UUID</key>
+				<string>EAFCD424-4FDF-4E99-A6E8-B4BD27CF19BE</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>5D3E1D98-AD90-4334-9CAA-EBE307B5F9F3</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12942,7 +12968,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
+				<string>5D3E1D98-AD90-4334-9CAA-EBE307B5F9F3</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12959,9 +12985,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
+				<string>5D3E1D98-AD90-4334-9CAA-EBE307B5F9F3</string>
 				<key>UUID</key>
-				<string>3B9E59A8-CC31-47A1-B259-2E893CA61DED</string>
+				<string>C991E714-FD76-400E-9FCA-4A0A8AF7BA9E</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -13416,61 +13442,15 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.math</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>UUID</key>
-				<string>0379502A-AEA0-4297-81D1-0406F4B7CF30</string>
-				<key>WFInput</key>
-				<string>1</string>
-				<key>WFMathOperand</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>switched</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFMathOperation</key>
-				<string>-</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Calculation Result</string>
-						<key>OutputUUID</key>
-						<string>0379502A-AEA0-4297-81D1-0406F4B7CF30</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>84376121-2493-4FB7-BC5B-99D94A0435CC</string>
+				<string>2A8E60DE-4701-48B8-AC60-A77245FCDA92</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>away</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -13485,7 +13465,7 @@ exit 0
 							<array>
 								<dict>
 									<key>CoercionItemClass</key>
-									<string>WFNumberContentItem</string>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
 									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
@@ -13493,31 +13473,12 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>switched</string>
+							<string>foreground</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
 					</dict>
 				</dict>
-				<key>WFNumberValue</key>
-				<string>1</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.returntohomescreen</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict/>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>84376121-2493-4FB7-BC5B-99D94A0435CC</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -13526,7 +13487,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>47593062-D58C-4D98-B9C6-48C789E04403</string>
+				<string>1A502296-7976-4B79-BE33-69AD4E6040D5</string>
 				<key>WFAppIdentifier</key>
 				<string>com.atebits.Tweetie2</string>
 				<key>WFSelectedApp</key>
@@ -13542,13 +13503,114 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>49FB0303-CAF3-4A9B-837C-0EA7BD8EA72E</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>x</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>49FB0303-CAF3-4A9B-837C-0EA7BD8EA72E</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>84376121-2493-4FB7-BC5B-99D94A0435CC</string>
+				<string>2A8E60DE-4701-48B8-AC60-A77245FCDA92</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.returntohomescreen</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
 				<key>UUID</key>
-				<string>A5C57296-671A-4240-87C6-89875533F3B8</string>
+				<string>9AECB75F-F66E-40B6-AD06-63A3FA2F23A6</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>away</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>9AECB75F-F66E-40B6-AD06-63A3FA2F23A6</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>2A8E60DE-4701-48B8-AC60-A77245FCDA92</string>
+				<key>UUID</key>
+				<string>DA964A13-7052-43FC-A881-39164C3F097B</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -14056,61 +14118,15 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.math</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>UUID</key>
-				<string>B45EA8F6-2239-4040-9EE9-FF3E3F14B3CB</string>
-				<key>WFInput</key>
-				<string>1</string>
-				<key>WFMathOperand</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>switched</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFMathOperation</key>
-				<string>-</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Calculation Result</string>
-						<key>OutputUUID</key>
-						<string>B45EA8F6-2239-4040-9EE9-FF3E3F14B3CB</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3069F6BC-82D0-49C7-9965-AF8017239436</string>
+				<string>BF37257E-2D1C-4375-A292-A69350E62B11</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>away</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -14125,7 +14141,7 @@ exit 0
 							<array>
 								<dict>
 									<key>CoercionItemClass</key>
-									<string>WFNumberContentItem</string>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
 									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
@@ -14133,31 +14149,12 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>switched</string>
+							<string>foreground</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
 					</dict>
 				</dict>
-				<key>WFNumberValue</key>
-				<string>1</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.returntohomescreen</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict/>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>3069F6BC-82D0-49C7-9965-AF8017239436</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -14166,7 +14163,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>B00AC055-7DAA-4DF3-9243-25215B6D9E0A</string>
+				<string>312E33B1-A141-4543-A3E7-36D039B5AB88</string>
 				<key>WFAppIdentifier</key>
 				<string>com.atebits.Tweetie2</string>
 				<key>WFSelectedApp</key>
@@ -14182,13 +14179,114 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>BF36FDC5-CE90-4E4F-B52D-05511EC6A5F2</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>x</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>BF36FDC5-CE90-4E4F-B52D-05511EC6A5F2</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>3069F6BC-82D0-49C7-9965-AF8017239436</string>
+				<string>BF37257E-2D1C-4375-A292-A69350E62B11</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.returntohomescreen</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
 				<key>UUID</key>
-				<string>4AF5E4BD-004C-44C7-95D6-9F8C7812BCC8</string>
+				<string>87AB314B-2BEC-410D-B900-740CEA185685</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>away</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>87AB314B-2BEC-410D-B900-740CEA185685</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>BF37257E-2D1C-4375-A292-A69350E62B11</string>
+				<key>UUID</key>
+				<string>58C0D4C9-F4BD-4ADF-9358-2BF634ED780A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -15673,6 +15771,25 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>E7D867B3-915D-47B4-99C8-84CE21D46F05</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>away</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -15680,25 +15797,18 @@ exit 0
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>1</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>E7D867B3-915D-47B4-99C8-84CE21D46F05</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>switched</string>
+				<string>foreground</string>
 			</dict>
 		</dict>
 		<dict>
@@ -15707,7 +15817,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
+				<string>BFF0013A-9876-45A3-A06E-12899C8FA4D1</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -15748,7 +15858,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
+				<string>BFF0013A-9876-45A3-A06E-12899C8FA4D1</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -15779,9 +15889,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
+				<string>BFF0013A-9876-45A3-A06E-12899C8FA4D1</string>
 				<key>UUID</key>
-				<string>356D7E6E-AF57-4344-A5EF-C2B745DCC0F7</string>
+				<string>169AC9B3-1E53-4365-8005-F18FBC693754</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -16193,110 +16303,11 @@ echo</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>WFVariableName</key>
-				<string>loop</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.repeat.count</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>CEADCD83-7639-4D09-80DA-142E05C0C851</string>
-				<key>UUID</key>
-				<string>196904EC-90E6-451B-9CEE-C18BD2E374FD</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFRepeatCount</key>
-				<real>5.0</real>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>315BEF43-9340-4D30-B8A3-3BE45852A594</string>
-				<key>WFCondition</key>
-				<integer>101</integer>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>loop</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9BB9D197-F1DF-49D1-A36E-0040DBE002A3</string>
-				<key>WFAnotherNumber</key>
-				<string>4</string>
-				<key>WFCondition</key>
-				<integer>1003</integer>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>Repeat Index 3</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-				<key>WFNumberValue</key>
-				<string>2</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9BB9D197-F1DF-49D1-A36E-0040DBE002A3</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
+				<string>9EC7E4F6-3C9F-4580-AFA5-B01CD139BEA8</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -16384,7 +16395,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>8CEABFB2-CA01-4A79-AAD2-B6DB488AF1B6</string>
+				<string>7ADEEFD2-1A7E-4FD1-872E-EB6E3F909992</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16393,7 +16404,116 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
+				<string>9EC7E4F6-3C9F-4580-AFA5-B01CD139BEA8</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>a-Shell handoff ($handoffMarker)
+The command touches tw_begin&lt;random&gt; when it starts and tw_done&lt;random&gt; when it finishes. The shortcut polls the a-Shell folder for those files every half second; $handoffMarker is empty until the file appears. The Mac runs the command directly and skips this.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFVariableName</key>
+				<string>handoffMarker</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.repeat.count</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>CEADCD83-7639-4D09-80DA-142E05C0C851</string>
+				<key>UUID</key>
+				<string>196904EC-90E6-451B-9CEE-C18BD2E374FD</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFRepeatCount</key>
+				<real>5.0</real>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>315BEF43-9340-4D30-B8A3-3BE45852A594</string>
+				<key>WFCondition</key>
+				<integer>101</integer>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>handoffMarker</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9BB9D197-F1DF-49D1-A36E-0040DBE002A3</string>
+				<key>WFAnotherNumber</key>
+				<string>4</string>
+				<key>WFCondition</key>
+				<integer>1003</integer>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>Repeat Index 3</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+				<key>WFNumberValue</key>
+				<string>2</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9BB9D197-F1DF-49D1-A36E-0040DBE002A3</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -16433,19 +16553,6 @@ exit 0
 				</dict>
 				<key>openWindow</key>
 				<string>open</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
-				<key>UUID</key>
-				<string>7264AD0A-91C0-4B54-BE40-3908C63E462F</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -16537,7 +16644,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16568,11 +16675,21 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.comment</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFCommentActionText</key>
+				<string>a-Shell handoff ($handoffMarker)
+The command touches tw_begin&lt;random&gt; when it starts and tw_done&lt;random&gt; when it finishes. The shortcut polls the a-Shell folder for those files every half second; $handoffMarker is empty until the file appears. The Mac runs the command directly and skips this.</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16612,7 +16729,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>handoffMarker</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -16657,7 +16774,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>handoffMarker</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -16741,7 +16858,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16801,6 +16918,19 @@ exit 0
 				<string>222E588C-A911-4A22-9C4A-87CD9D8E17EC</string>
 				<key>UUID</key>
 				<string>08B4F31F-EB3F-4EB8-AE53-99373FD3E7D6</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>9EC7E4F6-3C9F-4580-AFA5-B01CD139BEA8</string>
+				<key>UUID</key>
+				<string>2011DF7C-8652-42BE-A6A7-ABC8225AF8C5</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -17232,7 +17362,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>gifMenuOpen</string>
 			</dict>
 		</dict>
 		<dict>
@@ -17281,7 +17411,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>gifMenuOpen</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -17316,7 +17446,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>gifMenuOpen</string>
 			</dict>
 		</dict>
 		<dict>
@@ -17594,7 +17724,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>gifMenuOpen</string>
 			</dict>
 		</dict>
 		<dict>
@@ -17644,61 +17774,15 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.math</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>UUID</key>
-				<string>58E31854-5EA8-4830-AC0C-7F9880C9F01A</string>
-				<key>WFInput</key>
-				<string>1</string>
-				<key>WFMathOperand</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>switched</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFMathOperation</key>
-				<string>-</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Calculation Result</string>
-						<key>OutputUUID</key>
-						<string>58E31854-5EA8-4830-AC0C-7F9880C9F01A</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7EEEDE18-C4BC-4175-A7E0-4103A7A9F01D</string>
+				<string>E174B6D2-62FB-41B8-847F-4AB4506FCF03</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>away</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -17713,7 +17797,7 @@ exit 0
 							<array>
 								<dict>
 									<key>CoercionItemClass</key>
-									<string>WFNumberContentItem</string>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
 									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
@@ -17721,31 +17805,12 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>switched</string>
+							<string>foreground</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
 					</dict>
 				</dict>
-				<key>WFNumberValue</key>
-				<string>1</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.returntohomescreen</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict/>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>7EEEDE18-C4BC-4175-A7E0-4103A7A9F01D</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -17754,7 +17819,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>5003D719-9468-4949-BC43-0E9ADB7CC2A9</string>
+				<string>6CC3608E-73AD-4124-AEB7-AC8FC33FB692</string>
 				<key>WFAppIdentifier</key>
 				<string>com.atebits.Tweetie2</string>
 				<key>WFSelectedApp</key>
@@ -17770,13 +17835,114 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>D7C584BA-C452-443E-8E8C-91E87BC2EC12</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>x</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>D7C584BA-C452-443E-8E8C-91E87BC2EC12</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7EEEDE18-C4BC-4175-A7E0-4103A7A9F01D</string>
+				<string>E174B6D2-62FB-41B8-847F-4AB4506FCF03</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.returntohomescreen</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
 				<key>UUID</key>
-				<string>4EF84053-F08B-4118-BF2F-7042C7742746</string>
+				<string>7F0CF47C-796B-47FA-ADD9-EB659901E072</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>away</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>7F0CF47C-796B-47FA-ADD9-EB659901E072</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>E174B6D2-62FB-41B8-847F-4AB4506FCF03</string>
+				<key>UUID</key>
+				<string>B054D365-A5CB-41DF-8014-5B01E73AC41D</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -18828,6 +18994,114 @@ rm -f tw_done*
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
+				<string>E4ED0C09-3DEA-4FBA-B66A-7530B598FA48</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
+									<key>Type</key>
+									<string>WFCoercionVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.runshellscript</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>Input</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>FAAA8634-9FDE-47BC-92B2-1DD689DA3557</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>InputMode</key>
+				<string>to stdin</string>
+				<key>Script</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
+export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
+export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
+mkdir -p "$D"
+# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
+# a-Shell's ~/Documents folder and built-ins.
+cd "$D" || exit 0
+if ! command -v ffmpeg &gt;/dev/null; then
+	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
+	exit 0
+fi
+hideKeyboard() { :; }
+clear() { :; }
+cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
+eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
+exit 0
+</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>Shell</key>
+				<string>/bin/bash</string>
+				<key>UUID</key>
+				<string>975AB683-D278-4173-AAF7-B5AB76E52E97</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>E4ED0C09-3DEA-4FBA-B66A-7530B598FA48</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
 				<string>12870CF6-65DD-43C3-BE57-B18F526F6023</string>
 				<key>WFCondition</key>
 				<integer>0</integer>
@@ -18877,114 +19151,6 @@ rm -f tw_done*
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFConditionalActionString</key>
-				<string>Mac</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFStringContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>hiresDevice</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.runshellscript</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>Input</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Text</string>
-						<key>OutputUUID</key>
-						<string>FAAA8634-9FDE-47BC-92B2-1DD689DA3557</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>InputMode</key>
-				<string>to stdin</string>
-				<key>Script</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>string</key>
-						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
-export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
-# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
-export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
-mkdir -p "$D"
-# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
-# a-Shell's ~/Documents folder and built-ins.
-cd "$D" || exit 0
-if ! command -v ffmpeg &gt;/dev/null; then
-	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
-	exit 0
-fi
-hideKeyboard() { :; }
-clear() { :; }
-cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
-eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
-exit 0
-</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
-				<key>Shell</key>
-				<string>/bin/bash</string>
-				<key>UUID</key>
-				<string>754A8099-4183-46FE-9913-CD61ADDFCEA7</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>AsheKube.app.a-Shell-mini.ExecuteCommandIntent</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -19018,19 +19184,6 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
-				<key>UUID</key>
-				<string>F060B455-FB63-4567-A965-A3FC0BDAF78E</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
 				<string>12870CF6-65DD-43C3-BE57-B18F526F6023</string>
 				<key>UUID</key>
 				<string>5A39C43C-DF19-4DB7-BE98-042347CE2B20</string>
@@ -19040,32 +19193,21 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
+			<string>is.workflow.actions.gettext</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>WFInput</key>
+				<key>UUID</key>
+				<string>A4F801F1-5DF2-4FF9-8B76-3330086573C5</string>
+				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>true</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<key>string</key>
+						<string>away</string>
 					</dict>
 					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
+					<string>WFTextTokenString</string>
 				</dict>
-				<key>WFVariableName</key>
-				<string>shell</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19074,136 +19216,21 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>1</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFConditionalActionString</key>
-				<string>Mac</string>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFStringContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>hiresDevice</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.runshellscript</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>Input</key>
 				<dict>
 					<key>Value</key>
 					<dict>
 						<key>OutputName</key>
 						<string>Text</string>
 						<key>OutputUUID</key>
-						<string>FAAA8634-9FDE-47BC-92B2-1DD689DA3557</string>
+						<string>A4F801F1-5DF2-4FF9-8B76-3330086573C5</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
-				<key>InputMode</key>
-				<string>to stdin</string>
-				<key>Script</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>string</key>
-						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
-export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
-# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
-export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
-mkdir -p "$D"
-# Runs an a-Shell command line (read from stdin) with the macOS equivalents of
-# a-Shell's ~/Documents folder and built-ins.
-cd "$D" || exit 0
-if ! command -v ffmpeg &gt;/dev/null; then
-	osascript -e 'display alert "HiRes Twitter needs ffmpeg" message "Install it with: brew install ffmpeg"' &gt;/dev/null
-	exit 0
-fi
-hideKeyboard() { :; }
-clear() { :; }
-cmd=$(cat | sed -e 's#~/Documents#"$D"#g' -e 's/&amp;&gt; |/2&gt;\&amp;1 |/g' -e 's/open shortcuts://g')
-eval "$cmd" &gt;&gt;"$D/tw_shell.log" 2&gt;&amp;1
-exit 0
-</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
-				<key>Shell</key>
-				<string>/bin/bash</string>
-				<key>UUID</key>
-				<string>3B7D2874-CA32-4E8E-A066-4EBF6BC0B0C4</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
+				<key>WFVariableName</key>
+				<string>foreground</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19253,15 +19280,12 @@ exit 0
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
+			<string>is.workflow.actions.comment</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
-				<key>UUID</key>
-				<string>B204D9F4-F662-46FD-B453-22F9DD5F8D64</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
+				<key>WFCommentActionText</key>
+				<string>a-Shell handoff ($handoffMarker)
+The command touches tw_begin&lt;random&gt; when it starts and tw_done&lt;random&gt; when it finishes. The shortcut polls the a-Shell folder for those files every half second; $handoffMarker is empty until the file appears. The Mac runs the command directly and skips this.</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19270,7 +19294,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19308,7 +19332,7 @@ exit 0
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>loop</string>
+							<string>handoffMarker</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -19392,7 +19416,7 @@ exit 0
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>loop</string>
+				<string>handoffMarker</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19439,6 +19463,19 @@ exit 0
 				<string>12870CF6-65DD-43C3-BE57-B18F526F6023</string>
 				<key>UUID</key>
 				<string>B5BBD15D-9C37-4046-A1D3-8C2298791358</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>E4ED0C09-3DEA-4FBA-B66A-7530B598FA48</string>
+				<key>UUID</key>
+				<string>B3E5B71F-AF5F-4004-BC59-BB9793E04401</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -19823,7 +19860,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
+				<string>061DAC3B-CAD8-4E3F-BE35-C072B0956815</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -19885,7 +19922,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>0ECE9BAE-197C-4B80-97C4-1B4E4F596D9D</string>
+				<string>87058021-5113-4C33-828D-6E62D766692A</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19894,7 +19931,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
+				<string>061DAC3B-CAD8-4E3F-BE35-C072B0956815</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -19922,9 +19959,9 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
+				<string>061DAC3B-CAD8-4E3F-BE35-C072B0956815</string>
 				<key>UUID</key>
-				<string>BD90AF50-B3F3-4FA0-8D4E-BB8B3ABB2AAE</string>
+				<string>21335FC2-56E1-4FEF-86F1-34D6B75B1AC0</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -20091,61 +20128,15 @@ rm -f "$D"/tw_*</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.math</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>UUID</key>
-				<string>02F9079D-5EE8-4840-8088-78AC1FFEA1C3</string>
-				<key>WFInput</key>
-				<string>1</string>
-				<key>WFMathOperand</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>switched</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFMathOperation</key>
-				<string>-</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.setvariable</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>WFInput</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>OutputName</key>
-						<string>Calculation Result</string>
-						<key>OutputUUID</key>
-						<string>02F9079D-5EE8-4840-8088-78AC1FFEA1C3</string>
-						<key>Type</key>
-						<string>ActionOutput</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenAttachment</string>
-				</dict>
-				<key>WFVariableName</key>
-				<string>switched</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>135A9573-8D33-4D1B-9BB2-9B035831F208</string>
+				<string>01773426-A4F2-4D50-ACCF-9029187DA032</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>away</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -20160,7 +20151,7 @@ rm -f "$D"/tw_*</string>
 							<array>
 								<dict>
 									<key>CoercionItemClass</key>
-									<string>WFNumberContentItem</string>
+									<string>WFStringContentItem</string>
 									<key>Type</key>
 									<string>WFCoercionVariableAggrandizement</string>
 								</dict>
@@ -20168,31 +20159,12 @@ rm -f "$D"/tw_*</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>switched</string>
+							<string>foreground</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
 					</dict>
 				</dict>
-				<key>WFNumberValue</key>
-				<string>1</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.returntohomescreen</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict/>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>135A9573-8D33-4D1B-9BB2-9B035831F208</string>
-				<key>WFControlFlowMode</key>
-				<integer>1</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -20201,7 +20173,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>B4FF2C03-7238-407A-8EF2-1E7DC0DDDA63</string>
+				<string>C3618F8B-DA48-4472-92C5-B7388407FF88</string>
 				<key>WFAppIdentifier</key>
 				<string>com.atebits.Tweetie2</string>
 				<key>WFSelectedApp</key>
@@ -20217,13 +20189,114 @@ rm -f "$D"/tw_*</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>D48F82A6-A049-49C7-A77C-98A0834264A2</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>x</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>D48F82A6-A049-49C7-A77C-98A0834264A2</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.conditional</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>135A9573-8D33-4D1B-9BB2-9B035831F208</string>
+				<string>01773426-A4F2-4D50-ACCF-9029187DA032</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.returntohomescreen</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict/>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
 				<key>UUID</key>
-				<string>693B66D1-11DB-4D84-AAAE-DCDB88B6ECA2</string>
+				<string>7CB23948-65AB-40B4-92E5-EE9E633C8638</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>away</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>7CB23948-65AB-40B4-92E5-EE9E633C8638</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>foreground</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>01773426-A4F2-4D50-ACCF-9029187DA032</string>
+				<key>UUID</key>
+				<string>3DC53C7F-DF86-4B0A-BEF8-20BF84A36F96</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -21331,7 +21404,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
+				<string>32CEF1C7-694D-48E9-836A-9782A2249BAC</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -21412,7 +21485,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>82AA264A-8611-4317-860A-C5DCFD36E2F6</string>
+				<string>5EDC5EF1-4A4E-430D-9D73-DB5CD32E505E</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21421,7 +21494,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
+				<string>32CEF1C7-694D-48E9-836A-9782A2249BAC</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -21477,9 +21550,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
+				<string>32CEF1C7-694D-48E9-836A-9782A2249BAC</string>
 				<key>UUID</key>
-				<string>B502E333-7869-4952-900C-F2BE495584EE</string>
+				<string>2B50B6C5-48FF-42FB-AD0F-2FE5DDC3CDB2</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -22101,7 +22174,7 @@ Select Album to Save Media:
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
+				<string>6E3CC5C4-1FE0-4E38-9C66-55A3F2D5050E</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -22182,7 +22255,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>F301C45F-9C79-4607-960A-3E0FBFB3EE99</string>
+				<string>57B0C425-3D52-4CBC-BAA0-F6B972DF7BCC</string>
 			</dict>
 		</dict>
 		<dict>
@@ -22191,7 +22264,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
+				<string>6E3CC5C4-1FE0-4E38-9C66-55A3F2D5050E</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -22247,9 +22320,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
+				<string>6E3CC5C4-1FE0-4E38-9C66-55A3F2D5050E</string>
 				<key>UUID</key>
-				<string>88A8DBAE-A65B-414E-84E6-AE1830E414E4</string>
+				<string>4C6B0D65-F52E-45DE-B379-CC39601F4059</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -22615,60 +22688,6 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<string>D3CE50FF-4927-4986-A03C-BD83BCCAF6F9</string>
 				<key>UUID</key>
 				<string>FD727CA9-8811-47D5-A56F-1C45C8567FC3</string>
-				<key>WFControlFlowMode</key>
-				<integer>2</integer>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9D77FAEE-F3FA-4171-8E0C-76C9D8E685A5</string>
-				<key>WFCondition</key>
-				<integer>4</integer>
-				<key>WFControlFlowMode</key>
-				<integer>0</integer>
-				<key>WFInput</key>
-				<dict>
-					<key>Type</key>
-					<string>Variable</string>
-					<key>Variable</key>
-					<dict>
-						<key>Value</key>
-						<dict>
-							<key>Aggrandizements</key>
-							<array>
-								<dict>
-									<key>CoercionItemClass</key>
-									<string>WFNumberContentItem</string>
-									<key>Type</key>
-									<string>WFCoercionVariableAggrandizement</string>
-								</dict>
-							</array>
-							<key>Type</key>
-							<string>Variable</string>
-							<key>VariableName</key>
-							<string>switched</string>
-						</dict>
-						<key>WFSerializationType</key>
-						<string>WFTextTokenAttachment</string>
-					</dict>
-				</dict>
-				<key>WFNumberValue</key>
-				<string>1</string>
-			</dict>
-		</dict>
-		<dict>
-			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.conditional</string>
-			<key>WFWorkflowActionParameters</key>
-			<dict>
-				<key>GroupingIdentifier</key>
-				<string>9D77FAEE-F3FA-4171-8E0C-76C9D8E685A5</string>
-				<key>UUID</key>
-				<string>5A2918E2-1947-4A56-8BB9-DF022D03F820</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -23142,33 +23161,11 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
-			<string>is.workflow.actions.text.match</string>
+			<string>is.workflow.actions.comment</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
-				<key>UUID</key>
-				<string>4465C2AD-9D69-4956-BB69-858767DFE2EE</string>
-				<key>WFMatchTextPattern</key>
-				<string>(?&lt;=\nid:).+</string>
-				<key>text</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>version</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<key>WFCommentActionText</key>
+				<string>Downloads the latest release from GitHub.</string>
 			</dict>
 		</dict>
 		<dict>
@@ -23180,20 +23177,8 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{31, 1}</key>
-							<dict>
-								<key>OutputName</key>
-								<string>Matches</string>
-								<key>OutputUUID</key>
-								<string>4465C2AD-9D69-4956-BB69-858767DFE2EE</string>
-								<key>Type</key>
-								<string>ActionOutput</string>
-							</dict>
-						</dict>
 						<key>string</key>
-						<string>https://routinehub.co/download/￼/</string>
+						<string>https://github.com/nlopez/hires-twitter-shortcut/releases/latest/download/HiRes.Twitter.shortcut</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenString</string>
@@ -23345,34 +23330,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>WFCondition</key>
 				<integer>5</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>quit</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>quit</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -23395,7 +23353,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -23415,34 +23373,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>settings</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>settings</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -23465,7 +23396,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -23511,7 +23442,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>menu</string>
+				<string>settingsMenuOpen</string>
 			</dict>
 		</dict>
 		<dict>
@@ -23588,7 +23519,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>menu</string>
+							<string>settingsMenuOpen</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -24746,6 +24677,25 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>ED822B04-9E3D-459D-B876-F8AD30BE406A</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>download</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -24753,31 +24703,71 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<dict>
 					<key>Value</key>
 					<dict>
-						<key>Aggrandizements</key>
-						<array>
-							<dict>
-								<key>CoercionItemClass</key>
-								<string>WFDictionaryContentItem</string>
-								<key>Type</key>
-								<string>WFCoercionVariableAggrandizement</string>
-							</dict>
-							<dict>
-								<key>DictionaryKey</key>
-								<string>download</string>
-								<key>Type</key>
-								<string>WFDictionaryValueVariableAggrandizement</string>
-							</dict>
-						</array>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>ED822B04-9E3D-459D-B876-F8AD30BE406A</string>
 						<key>Type</key>
-						<string>Variable</string>
-						<key>VariableName</key>
-						<string>mainDict</string>
+						<string>ActionOutput</string>
 					</dict>
 					<key>WFSerializationType</key>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>C70CCAAD-EFEC-4226-A434-C36E0D0252CF</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.gettext</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>B8CBF802-9C6B-4E03-BF63-042AB6B087A3</string>
+				<key>WFTextActionText</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>string</key>
+						<string>menu</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setvariable</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Text</string>
+						<key>OutputUUID</key>
+						<string>B8CBF802-9C6B-4E03-BF63-042AB6B087A3</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFVariableName</key>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -24820,7 +24810,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>menu</string>
+				<string>settingsMenuOpen</string>
 			</dict>
 		</dict>
 		<dict>
@@ -25918,7 +25908,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
+				<string>4DAE622F-0F42-4E85-BB10-90F904E3555D</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -25999,7 +25989,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>A27C30D7-A17E-495D-A9CE-486C684B8F5D</string>
+				<string>1605296F-F7CF-440C-B47B-388A672146D9</string>
 			</dict>
 		</dict>
 		<dict>
@@ -26008,7 +25998,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
+				<string>4DAE622F-0F42-4E85-BB10-90F904E3555D</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26064,9 +26054,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
+				<string>4DAE622F-0F42-4E85-BB10-90F904E3555D</string>
 				<key>UUID</key>
-				<string>21C286AD-F9D2-4A7C-9486-A242BB54D1BF</string>
+				<string>C3923458-058F-4DE1-B27A-F7544E247FF8</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26187,34 +26177,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>account</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>account</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -26237,7 +26200,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -26298,7 +26261,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
+				<string>A54C7618-267E-4004-8F14-DF983A4E6065</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26352,7 +26315,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
+				<string>A54C7618-267E-4004-8F14-DF983A4E6065</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26388,9 +26351,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
+				<string>A54C7618-267E-4004-8F14-DF983A4E6065</string>
 				<key>UUID</key>
-				<string>AA3A5C6D-466E-495D-870C-041CE63222A5</string>
+				<string>5D9299E6-5D0B-4230-8FFF-19E27293206A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26424,36 +26387,9 @@ Script.complete()</string>
 				<key>UUID</key>
 				<string>8B604E5F-C587-457C-B092-569CC6FF1949</string>
 				<key>WFCondition</key>
-				<integer>5</integer>
+				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>download</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>menu</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -26476,7 +26412,7 @@ Script.complete()</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -26501,7 +26437,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
+				<string>7A6DFF0D-14F2-4253-8FAB-81182E83EC6A</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26542,7 +26478,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
+				<string>7A6DFF0D-14F2-4253-8FAB-81182E83EC6A</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26557,7 +26493,7 @@ Script.complete()</string>
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>96F99154-C413-4EA0-BCA4-5C3402F39429</string>
+				<string>7E96154B-34A7-429F-AD4D-C6055A7F821E</string>
 				<key>script</key>
 				<string>let fm = FileManager.local()
 let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
@@ -26587,7 +26523,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
+				<string>7A6DFF0D-14F2-4253-8FAB-81182E83EC6A</string>
 				<key>UUID</key>
 				<string>E4894CE0-CECF-491B-8C5A-210F04B95F30</string>
 				<key>WFControlFlowMode</key>
@@ -27129,6 +27065,331 @@ return {}</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.dictionary</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>5288D713-7B9C-4759-9BF4-A5B46892170E</string>
+				<key>WFItems</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>WFDictionaryFieldValueItems</key>
+						<array>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>contact</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>contact</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>contact2</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>contact2</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>account</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>account</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>settings</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>settings</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>getlink</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>getlink</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+							<dict>
+								<key>WFItemType</key>
+								<integer>0</integer>
+								<key>WFKey</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>attachmentsByRange</key>
+										<dict>
+											<key>{0, 1}</key>
+											<dict>
+												<key>Aggrandizements</key>
+												<array>
+													<dict>
+														<key>DictionaryKey</key>
+														<string>quit</string>
+														<key>Type</key>
+														<string>WFDictionaryValueVariableAggrandizement</string>
+													</dict>
+												</array>
+												<key>Type</key>
+												<string>Variable</string>
+												<key>VariableName</key>
+												<string>mainDict</string>
+											</dict>
+										</dict>
+										<key>string</key>
+										<string>￼</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+								<key>WFValue</key>
+								<dict>
+									<key>Value</key>
+									<dict>
+										<key>string</key>
+										<string>quit</string>
+									</dict>
+									<key>WFSerializationType</key>
+									<string>WFTextTokenString</string>
+								</dict>
+							</dict>
+						</array>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFDictionaryFieldValue</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.getvalueforkey</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>1710EA4C-888E-4195-A374-84032B009E42</string>
+				<key>WFDictionaryKey</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{0, 1}</key>
+							<dict>
+								<key>OutputName</key>
+								<string>Chosen Item</string>
+								<key>OutputUUID</key>
+								<string>900C4179-ED4C-4751-A3E7-ADA80619191A</string>
+								<key>Type</key>
+								<string>ActionOutput</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string>￼</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+				<key>WFGetDictionaryValueType</key>
+				<string>Value</string>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Dictionary</string>
+						<key>OutputUUID</key>
+						<string>5288D713-7B9C-4759-9BF4-A5B46892170E</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.setvariable</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -27137,9 +27398,9 @@ return {}</string>
 					<key>Value</key>
 					<dict>
 						<key>OutputName</key>
-						<string>Chosen Item</string>
+						<string>Dictionary Value</string>
 						<key>OutputUUID</key>
-						<string>900C4179-ED4C-4751-A3E7-ADA80619191A</string>
+						<string>1710EA4C-888E-4195-A374-84032B009E42</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -27147,7 +27408,7 @@ return {}</string>
 					<string>WFTextTokenAttachment</string>
 				</dict>
 				<key>WFVariableName</key>
-				<string>command</string>
+				<string>state</string>
 			</dict>
 		</dict>
 		<dict>
@@ -27175,34 +27436,7 @@ return {}</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>getlink</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>getlink</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -27225,7 +27459,7 @@ return {}</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -27465,34 +27699,7 @@ return {}</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>contact</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>contact</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -27515,7 +27722,7 @@ return {}</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -27549,7 +27756,7 @@ return {}</string>
 						<array>
 							<dict>
 								<key>DictionaryKey</key>
-								<string>shortcutpage</string>
+								<string>upstreampage</string>
 								<key>Type</key>
 								<string>WFDictionaryValueVariableAggrandizement</string>
 							</dict>
@@ -27595,34 +27802,7 @@ return {}</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
-				<dict>
-					<key>Value</key>
-					<dict>
-						<key>attachmentsByRange</key>
-						<dict>
-							<key>{0, 1}</key>
-							<dict>
-								<key>Aggrandizements</key>
-								<array>
-									<dict>
-										<key>DictionaryKey</key>
-										<string>contact2</string>
-										<key>Type</key>
-										<string>WFDictionaryValueVariableAggrandizement</string>
-									</dict>
-								</array>
-								<key>Type</key>
-								<string>Variable</string>
-								<key>VariableName</key>
-								<string>mainDict</string>
-							</dict>
-						</dict>
-						<key>string</key>
-						<string>￼</string>
-					</dict>
-					<key>WFSerializationType</key>
-					<string>WFTextTokenString</string>
-				</dict>
+				<string>contact2</string>
 				<key>WFControlFlowMode</key>
 				<integer>0</integer>
 				<key>WFInput</key>
@@ -27645,7 +27825,7 @@ return {}</string>
 							<key>Type</key>
 							<string>Variable</string>
 							<key>VariableName</key>
-							<string>command</string>
+							<string>state</string>
 						</dict>
 						<key>WFSerializationType</key>
 						<string>WFTextTokenAttachment</string>
@@ -27812,7 +27992,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
+				<string>A42E421D-678B-40E5-9AB3-B228EB4EA6E6</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -27852,6 +28032,8 @@ return {}</string>
 			<string>is.workflow.actions.openapp</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
+				<key>UUID</key>
+				<string>FAA68925-EDD8-462E-A8BA-DBA998C75C3D</string>
 				<key>WFAppIdentifier</key>
 				<string>com.apple.Photos</string>
 				<key>WFSelectedApp</key>
@@ -27871,7 +28053,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
+				<string>A42E421D-678B-40E5-9AB3-B228EB4EA6E6</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -27902,9 +28084,9 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
+				<string>A42E421D-678B-40E5-9AB3-B228EB4EA6E6</string>
 				<key>UUID</key>
-				<string>5306B467-45BC-448C-AE1A-96E0D2CED4BD</string>
+				<string>9A786118-DEB5-46FC-98A7-DBF463CF7FD4</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
