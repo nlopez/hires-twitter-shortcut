@@ -22,7 +22,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>8907193B-E143-41A6-88D1-254B64770CF1</string>
+				<string>A6548AED-BFBE-4550-B170-51EAEDE39694</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -64,7 +64,7 @@ https://bsky.app/profile/gluebyte.bsky.social</string>
 						<key>OutputName</key>
 						<string>Text</string>
 						<key>OutputUUID</key>
-						<string>8907193B-E143-41A6-88D1-254B64770CF1</string>
+						<string>A6548AED-BFBE-4550-B170-51EAEDE39694</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -2837,7 +2837,7 @@ No Twitter link in clipboard.
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
+				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -2886,8 +2886,9 @@ No Twitter link in clipboard.
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 rm -f "$D"/tw_*</string>
@@ -2898,7 +2899,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>7290F2A5-7EE9-43CD-B703-16BCFE97F184</string>
+				<string>22DB92FD-EB44-4BA7-9142-F0A321A88772</string>
 			</dict>
 		</dict>
 		<dict>
@@ -2907,7 +2908,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>4F42B41F-B127-4CDC-8391-E44D8EEC1200</string>
+				<string>FA117DF8-5B4E-40EA-B29C-5079AFC3D219</string>
 				<key>WFFile</key>
 				<dict>
 					<key>displayName</key>
@@ -2934,7 +2935,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>C525DD7C-3276-4709-B6E2-2DC79C2A09F0</string>
+				<string>3EB25F48-1568-4482-B5F6-FD098FC4705D</string>
 				<key>WFFile</key>
 				<dict>
 					<key>Value</key>
@@ -2942,7 +2943,7 @@ rm -f "$D"/tw_*</string>
 						<key>OutputName</key>
 						<string>Folder</string>
 						<key>OutputUUID</key>
-						<string>4F42B41F-B127-4CDC-8391-E44D8EEC1200</string>
+						<string>FA117DF8-5B4E-40EA-B29C-5079AFC3D219</string>
 						<key>Type</key>
 						<string>ActionOutput</string>
 					</dict>
@@ -2952,7 +2953,7 @@ rm -f "$D"/tw_*</string>
 				<key>WFFileErrorIfNotFound</key>
 				<true/>
 				<key>WFGetFilePath</key>
-				<string>HiRes Twitter</string>
+				<string>HiRes Twitter.nosync</string>
 				<key>WFShowFilePicker</key>
 				<false/>
 			</dict>
@@ -2963,7 +2964,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
+				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -3118,7 +3119,7 @@ If already installed, open it once</string>
 				<key>GroupingIdentifier</key>
 				<string>D9B0B554-EE5E-4663-8DE5-A9D9F7622102</string>
 				<key>UUID</key>
-				<string>9B2FAE86-E468-45FF-A732-112B8DE9D4B1</string>
+				<string>A002F78A-F481-4E29-BEE8-918A6A65B918</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -3129,7 +3130,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>67F0ABE4-9921-439B-BB85-627B24F51F68</string>
+				<string>6A93A045-AA30-4141-ADB6-D97BA5BAEA1F</string>
 				<key>UUID</key>
 				<string>7BD70D8D-9875-4DA2-A256-827296E996B8</string>
 				<key>WFControlFlowMode</key>
@@ -3971,6 +3972,151 @@ If already installed, open it once</string>
 		</dict>
 		<dict>
 			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<key>WFCondition</key>
+				<integer>4</integer>
+				<key>WFConditionalActionString</key>
+				<string>Mac</string>
+				<key>WFControlFlowMode</key>
+				<integer>0</integer>
+				<key>WFInput</key>
+				<dict>
+					<key>Type</key>
+					<string>Variable</string>
+					<key>Variable</key>
+					<dict>
+						<key>Value</key>
+						<dict>
+							<key>Aggrandizements</key>
+							<array>
+								<dict>
+									<key>CoercionItemClass</key>
+									<string>WFStringContentItem</string>
+									<key>Type</key>
+									<string>WFCoercionVariableAggrandizement</string>
+								</dict>
+							</array>
+							<key>Type</key>
+							<string>Variable</string>
+							<key>VariableName</key>
+							<string>hiresDevice</string>
+						</dict>
+						<key>WFSerializationType</key>
+						<string>WFTextTokenAttachment</string>
+					</dict>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.setitemname</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>09533F99-BABE-49E8-840B-6384BF42F71D</string>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>Type</key>
+						<string>Variable</string>
+						<key>VariableName</key>
+						<string>pref</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFName</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>attachmentsByRange</key>
+						<dict>
+							<key>{0, 1}</key>
+							<dict>
+								<key>Aggrandizements</key>
+								<array>
+									<dict>
+										<key>DictionaryKey</key>
+										<string>filename</string>
+										<key>Type</key>
+										<string>WFDictionaryValueVariableAggrandizement</string>
+									</dict>
+								</array>
+								<key>Type</key>
+								<string>Variable</string>
+								<key>VariableName</key>
+								<string>mainDict</string>
+							</dict>
+						</dict>
+						<key>string</key>
+						<string>￼</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenString</string>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.documentpicker.save</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>UUID</key>
+				<string>10C0E585-EFA0-470B-A87B-74602AA592F5</string>
+				<key>WFAskWhereToSave</key>
+				<false/>
+				<key>WFFileDestinationPath</key>
+				<string></string>
+				<key>WFFolder</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Shell Folder</string>
+						<key>OutputUUID</key>
+						<string>7BD70D8D-9875-4DA2-A256-827296E996B8</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFInput</key>
+				<dict>
+					<key>Value</key>
+					<dict>
+						<key>OutputName</key>
+						<string>Renamed Item</string>
+						<key>OutputUUID</key>
+						<string>09533F99-BABE-49E8-840B-6384BF42F71D</string>
+						<key>Type</key>
+						<string>ActionOutput</string>
+					</dict>
+					<key>WFSerializationType</key>
+					<string>WFTextTokenAttachment</string>
+				</dict>
+				<key>WFSaveFileOverwrite</key>
+				<true/>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<key>WFControlFlowMode</key>
+				<integer>1</integer>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
 			<string>is.workflow.actions.documentpicker.save</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
@@ -4035,6 +4181,19 @@ If already installed, open it once</string>
 				</dict>
 				<key>WFSaveFileOverwrite</key>
 				<true/>
+			</dict>
+		</dict>
+		<dict>
+			<key>WFWorkflowActionIdentifier</key>
+			<string>is.workflow.actions.conditional</string>
+			<key>WFWorkflowActionParameters</key>
+			<dict>
+				<key>GroupingIdentifier</key>
+				<string>83CBDCEF-706B-4C8F-8D9C-F833E232FA69</string>
+				<key>UUID</key>
+				<string>5B430BEA-E5AD-4CF0-B960-AE2926CED016</string>
+				<key>WFControlFlowMode</key>
+				<integer>2</integer>
 			</dict>
 		</dict>
 		<dict>
@@ -5034,7 +5193,7 @@ If already installed, open it once</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
+				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -5082,7 +5241,7 @@ If already installed, open it once</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -5102,8 +5261,9 @@ If already installed, open it once</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -5114,7 +5274,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>986B5669-E903-41C5-B10A-97B4313398B1</string>
+				<string>8263436A-C72C-4FC3-BA4A-AF4B0471C3A5</string>
 			</dict>
 		</dict>
 		<dict>
@@ -5123,7 +5283,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
+				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -5179,9 +5339,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8D09EFAD-94F8-4767-9656-CB43DDE95A17</string>
+				<string>F3566DD7-A636-4C24-8B89-7E3D9287CB0D</string>
 				<key>UUID</key>
-				<string>17E9B064-FF1B-4CCF-9889-91D05529F3FD</string>
+				<string>790F90BE-B3A3-4D9B-91D4-A51C21B0F2BD</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -5736,7 +5896,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
+				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -5784,7 +5944,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{2536, 1}</key>
+							<key>{2636, 1}</key>
 							<dict>
 								<key>OutputName</key>
 								<string>ID</string>
@@ -5793,7 +5953,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 								<key>Type</key>
 								<string>ActionOutput</string>
 							</dict>
-							<key>{2555, 1}</key>
+							<key>{2655, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -5813,8 +5973,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs the shortcut's Scriptable tweet lookup under Node.js and prints its JSON result.
@@ -6039,7 +6200,7 @@ HIRES_JS
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>B9C76DF1-5678-499E-A33C-9BFF22ED764D</string>
+				<string>1044DA06-7444-474D-8326-A2EDCB244E9F</string>
 			</dict>
 		</dict>
 		<dict>
@@ -6048,7 +6209,7 @@ HIRES_JS
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
+				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6061,7 +6222,7 @@ HIRES_JS
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>B3366402-9583-4218-A96C-4D493DC9AB4E</string>
+				<string>78FA8164-B3B1-420A-9E6C-8230AD834A38</string>
 				<key>script</key>
 				<dict>
 					<key>Value</key>
@@ -6283,7 +6444,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>BA85E5E3-6D83-4D58-B51F-7FB743DA6BDC</string>
+				<string>DE0BC943-1688-4275-9106-D19B68E915E7</string>
 				<key>UUID</key>
 				<string>A8FA83AB-1578-4869-9826-35FBC16A5006</string>
 				<key>WFControlFlowMode</key>
@@ -6383,7 +6544,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
+				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -6424,7 +6585,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
+				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6475,9 +6636,9 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>881ABDDF-745A-4CAE-873A-B7C074C56378</string>
+				<string>2E21FC6F-CE21-4845-8997-48D7702E7C96</string>
 				<key>UUID</key>
-				<string>A6AFAFD1-1001-4D57-BC9B-58353C9D9E68</string>
+				<string>B59CC3D8-0806-4FCF-A077-302785412E5B</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -6922,7 +7083,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
+				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -6963,7 +7124,7 @@ async function tweetMedia() {
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
+				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -6996,9 +7157,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>52BEC58F-523F-487E-AB08-17CD9872441A</string>
+				<string>F6094870-2256-4B2D-9B3C-62C515600374</string>
 				<key>UUID</key>
-				<string>D5D56B2A-5466-47CB-899A-725292E71538</string>
+				<string>98523C86-5420-43C9-8DD7-C112C4FD2537</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -8056,7 +8217,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
+				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -8104,7 +8265,7 @@ Script.complete()</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -8124,8 +8285,9 @@ Script.complete()</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -8136,7 +8298,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>AA676469-40C0-4143-BBBC-6768224A2FDA</string>
+				<string>576A3325-DB4F-48C1-91E0-EBFCA3A5237F</string>
 			</dict>
 		</dict>
 		<dict>
@@ -8145,7 +8307,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
+				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -8201,9 +8363,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EDB492CA-4DB6-4DB2-9B65-43701461813A</string>
+				<string>3ACA1F54-C520-4FCB-862F-37B02C057923</string>
 				<key>UUID</key>
-				<string>0F8DE59E-8417-4EEA-A658-4F828E58F793</string>
+				<string>78B7F46A-E286-4F6C-9A02-9CD3C4785B53</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -8936,7 +9098,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
+				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -8984,7 +9146,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -9004,8 +9166,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -9016,7 +9179,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>C87CF785-8ABC-48AD-8C1D-6F98B6412CE3</string>
+				<string>C19723B1-A94B-4F48-80A4-FA7462A2D6DF</string>
 			</dict>
 		</dict>
 		<dict>
@@ -9025,7 +9188,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
+				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -9081,9 +9244,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>8C5BE217-C91E-4FB2-84BC-7DD0D08673E6</string>
+				<string>EBE7A81B-AEBF-45F8-86C5-7FE291763BFE</string>
 				<key>UUID</key>
-				<string>D8A43A3E-8181-4DA7-870F-E2A7FAF6E991</string>
+				<string>CFE9AE97-3269-45C6-A1EE-1F863C8D4CD7</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -9749,7 +9912,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
+				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -9797,7 +9960,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -9817,8 +9980,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -9829,7 +9993,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>1D7EBD71-B1CF-49C6-B742-3455F3031102</string>
+				<string>72D2C2C6-8DA8-4A90-96AF-82EDDFE4BEBE</string>
 			</dict>
 		</dict>
 		<dict>
@@ -9838,7 +10002,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
+				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -9894,9 +10058,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>2677D7BF-4E78-40D5-91ED-23838DB7C067</string>
+				<string>C9A8CEBF-A998-4F98-9830-B6DE9D3877F5</string>
 				<key>UUID</key>
-				<string>68D97414-3E0C-41E9-B8F0-55A027B30C88</string>
+				<string>35E24E77-257F-4AC3-9C81-FF5EFBB084B5</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11149,7 +11313,7 @@ rm -f tw_0.mp4</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
+				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11212,8 +11376,9 @@ rm -f tw_0.mp4</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -11236,7 +11401,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>6AAD3810-C74D-4E5C-A92D-8E785DED7AEA</string>
+				<string>AEC066BC-1FBD-456B-92E0-5206EC748111</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11245,7 +11410,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
+				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11283,9 +11448,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>5408E9FF-4361-40CE-B0A7-24AA2AB500FD</string>
+				<string>4DADBA15-72B3-476C-8DC6-B5EECD189422</string>
 				<key>UUID</key>
-				<string>4E92BBDC-0CFA-4E19-B5A3-3C25DAA2F595</string>
+				<string>B8F2A103-BDC5-422E-899D-1ADFAB2C4EA3</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11367,7 +11532,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
+				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11430,8 +11595,9 @@ exit 0
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -11454,7 +11620,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>9A4E90BB-1AF8-4595-94A3-F1DD366F8B12</string>
+				<string>465D94D2-8460-4781-A036-B24DC2A98283</string>
 			</dict>
 		</dict>
 		<dict>
@@ -11463,7 +11629,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
+				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11519,9 +11685,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>90C3A97B-99FD-4CCA-9012-2888FDBB7A13</string>
+				<string>6463D3F4-89D6-42D3-A376-780C2A08842D</string>
 				<key>UUID</key>
-				<string>04A78010-273E-4228-B7F0-3C2DFDEB9265</string>
+				<string>65F786F6-4CCE-42EE-AD30-3F18129C395A</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -11911,7 +12077,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
+				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -11952,7 +12118,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
+				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -11983,9 +12149,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0FEA107E-623B-4FA6-B607-092DDA354B19</string>
+				<string>882AF458-92F6-47F4-8E67-D0AC6926B5A1</string>
 				<key>UUID</key>
-				<string>265951E1-BC18-4A5F-82EB-B5ACFED3D0EE</string>
+				<string>B82555FC-C9B2-4B8F-B733-7979B8AA628C</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -12131,7 +12297,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
+				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12172,7 +12338,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>7FB3A453-4DF4-4E61-B673-8C8141486182</string>
+				<string>CB7C4B35-7E0E-447A-B3B9-24160BE10A8E</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12234,7 +12400,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
+				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12245,7 +12411,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>UUID</key>
-				<string>48BAB8E5-84B7-493F-AD1E-767855EB8029</string>
+				<string>AC0BD66A-05BD-47A6-B17F-75C0CD6403A7</string>
 				<key>WFTextActionText</key>
 				<dict>
 					<key>Value</key>
@@ -12310,7 +12476,7 @@ ffmpeg -v error -stats -protocol_whitelist file,tls,tcp,https,crypto -i tw_1.m3u
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>CDC83237-3051-44A5-8398-8D9271328977</string>
+				<string>7C9500F3-A7F7-4B5E-92F4-1A963F05DE73</string>
 				<key>UUID</key>
 				<string>7484EEF6-6712-44E6-985F-A6182321306D</string>
 				<key>WFControlFlowMode</key>
@@ -12492,7 +12658,7 @@ open shortcuts:</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
+				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12555,8 +12721,9 @@ open shortcuts:</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -12579,7 +12746,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>960ED349-F6E9-41A3-B634-D7F628ABB76C</string>
+				<string>D58729FE-2D22-42C4-B228-6F2FE1BD5686</string>
 			</dict>
 		</dict>
 		<dict>
@@ -12588,7 +12755,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
+				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12626,9 +12793,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>C4800420-4085-4735-9450-BD107D6DF2D6</string>
+				<string>E683E6CD-2303-4500-B60F-B1F6D3F6B943</string>
 				<key>UUID</key>
-				<string>0DD5CF71-A250-413B-B17C-572796954557</string>
+				<string>EDC13D32-9730-49FF-8E15-104F0800F35B</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -12734,7 +12901,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
+				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -12775,7 +12942,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
+				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -12792,9 +12959,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>E8F2098A-817A-44DB-B98B-995D5DC6208A</string>
+				<string>2E3837F1-B435-4FA5-A97A-9F4B4E320991</string>
 				<key>UUID</key>
-				<string>6AD7490A-E47D-48EE-985B-36DB2D9BBD1B</string>
+				<string>3B9E59A8-CC31-47A1-B259-2E893CA61DED</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -15540,7 +15707,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
+				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -15581,7 +15748,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
+				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -15612,9 +15779,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>F77BCF05-20F8-4DB6-9B78-B78549EAF2C2</string>
+				<string>C78CD895-5FA4-44CC-B9C9-BE6879DF025B</string>
 				<key>UUID</key>
-				<string>90FCFBD6-D5AF-47AC-92FB-CDDAA50EC1C1</string>
+				<string>356D7E6E-AF57-4344-A5EF-C2B745DCC0F7</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -16129,7 +16296,7 @@ echo</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
+				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -16192,8 +16359,9 @@ echo</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -16216,7 +16384,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>F2DEAF0F-FD9A-45FA-A8DA-3FF273458B39</string>
+				<string>8CEABFB2-CA01-4A79-AAD2-B6DB488AF1B6</string>
 			</dict>
 		</dict>
 		<dict>
@@ -16225,7 +16393,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
+				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -16273,9 +16441,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7792C022-A9AF-4ACD-85E0-88A59B004827</string>
+				<string>BBFC1C1C-1491-4993-A3B6-8633746CB794</string>
 				<key>UUID</key>
-				<string>B214ADC0-FCDB-4009-89D6-E88195F1413D</string>
+				<string>7264AD0A-91C0-4B54-BE40-3908C63E462F</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -18713,7 +18881,7 @@ rm -f tw_done*
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
+				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -18776,8 +18944,9 @@ rm -f tw_done*
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -18800,7 +18969,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>2E44F0D1-9E51-42C4-88AC-6C22780B43D4</string>
+				<string>754A8099-4183-46FE-9913-CD61ADDFCEA7</string>
 			</dict>
 		</dict>
 		<dict>
@@ -18809,7 +18978,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
+				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -18849,9 +19018,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>EA356149-EFD3-484B-BF99-C6BDEE63B890</string>
+				<string>652160A1-C285-4D26-9D95-080AADE6BEE5</string>
 				<key>UUID</key>
-				<string>A46D7F37-8859-487B-B796-71C5D19CD4C1</string>
+				<string>F060B455-FB63-4567-A965-A3FC0BDAF78E</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -18935,7 +19104,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
+				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -18998,8 +19167,9 @@ exit 0
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 # Runs an a-Shell command line (read from stdin) with the macOS equivalents of
@@ -19022,7 +19192,7 @@ exit 0
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>58813140-3D08-4687-B6F3-8EC0CA403DEB</string>
+				<string>3B7D2874-CA32-4E8E-A066-4EBF6BC0B0C4</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19031,7 +19201,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
+				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -19087,9 +19257,9 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0E9FB3EA-F539-4C42-B48C-1A858348853A</string>
+				<string>9D56FF11-B87D-4265-AA5B-882978BC4539</string>
 				<key>UUID</key>
-				<string>9344AC83-937E-4087-807D-B5B6D4C69671</string>
+				<string>B204D9F4-F662-46FD-B453-22F9DD5F8D64</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -19653,7 +19823,7 @@ exit 0
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
+				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -19702,8 +19872,9 @@ exit 0
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 rm -f "$D"/tw_*</string>
@@ -19714,7 +19885,7 @@ rm -f "$D"/tw_*</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>948A221C-8D1B-4817-91AB-F2B9667322AE</string>
+				<string>0ECE9BAE-197C-4B80-97C4-1B4E4F596D9D</string>
 			</dict>
 		</dict>
 		<dict>
@@ -19723,7 +19894,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
+				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -19751,9 +19922,9 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>12C7A811-5747-4CA6-A924-F79A0A030034</string>
+				<string>84E0C599-F588-4478-8F28-42AD6CB3F94F</string>
 				<key>UUID</key>
-				<string>94646ACE-5FA4-469B-9245-AA26D2C4B38A</string>
+				<string>BD90AF50-B3F3-4FA0-8D4E-BB8B3ABB2AAE</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -21160,7 +21331,7 @@ rm -f "$D"/tw_*</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
+				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -21208,7 +21379,7 @@ rm -f "$D"/tw_*</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -21228,8 +21399,9 @@ rm -f "$D"/tw_*</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -21240,7 +21412,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>3445B96F-5EF5-4E6F-9E1D-377BA8CB8630</string>
+				<string>82AA264A-8611-4317-860A-C5DCFD36E2F6</string>
 			</dict>
 		</dict>
 		<dict>
@@ -21249,7 +21421,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
+				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -21305,9 +21477,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>49B564B3-F665-44AC-9D43-E7FD4AADB160</string>
+				<string>8EBA81F6-686C-46B9-8BD1-C9A56624206B</string>
 				<key>UUID</key>
-				<string>5DA16A1D-A6FD-4810-9BE6-63BB00F1CC95</string>
+				<string>B502E333-7869-4952-900C-F2BE495584EE</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -21929,7 +22101,7 @@ Select Album to Save Media:
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
+				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -21977,7 +22149,7 @@ Select Album to Save Media:
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -21997,8 +22169,9 @@ Select Album to Save Media:
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -22009,7 +22182,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>9C04060D-4D48-4D18-9710-A0E5CDD4A6E5</string>
+				<string>F301C45F-9C79-4607-960A-3E0FBFB3EE99</string>
 			</dict>
 		</dict>
 		<dict>
@@ -22018,7 +22191,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
+				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -22074,9 +22247,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>7ADE5514-0F5C-4AD0-B83F-059E351E0D69</string>
+				<string>75FE468F-C324-48A9-9D85-B905373BD10F</string>
 				<key>UUID</key>
-				<string>046003E3-A14F-4F1F-88AF-9E6FAF9A287C</string>
+				<string>88A8DBAE-A65B-414E-84E6-AE1830E414E4</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -25745,7 +25918,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
+				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -25793,7 +25966,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 					<dict>
 						<key>attachmentsByRange</key>
 						<dict>
-							<key>{490, 1}</key>
+							<key>{590, 1}</key>
 							<dict>
 								<key>Aggrandizements</key>
 								<array>
@@ -25813,8 +25986,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 						<key>string</key>
 						<string># Shared prelude for the shortcut's macOS "Run Shell Script" actions.
 export PATH="$HOME/.local/state/nix/profiles/dotfiles/bin:$HOME/.nix-profile/bin:/run/current-system/sw/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.
-D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter"
+# Work folder the shortcut reaches as iCloud Drive/Shortcuts/HiRes Twitter.nosync.
+# iCloud Drive does not sync names ending in .nosync, so temporary videos stay local.
+D="$HOME/Library/Mobile Documents/iCloud~is~workflow~my~workflows/Documents/HiRes Twitter.nosync"
 export HIRES_STATE_DIR="$HOME/Library/Application Support/HiRes Twitter"
 mkdir -p "$D"
 cd "$D" &amp;&amp; rm -f "￼"</string>
@@ -25825,7 +25999,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 				<key>Shell</key>
 				<string>/bin/bash</string>
 				<key>UUID</key>
-				<string>643C819D-9ACE-42C7-928E-3C65AF4A9D89</string>
+				<string>A27C30D7-A17E-495D-A9CE-486C684B8F5D</string>
 			</dict>
 		</dict>
 		<dict>
@@ -25834,7 +26008,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
+				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -25890,9 +26064,9 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>A07A5B42-BDD6-4DDF-8683-8D26F5F8B3AA</string>
+				<string>E66E2F9B-8D3A-4660-9AA6-AE85DB22D6D8</string>
 				<key>UUID</key>
-				<string>2BD0C8F8-1580-430E-A087-7DF6A5714909</string>
+				<string>21C286AD-F9D2-4A7C-9486-A242BB54D1BF</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26124,7 +26298,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
+				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26178,7 +26352,7 @@ cd "$D" &amp;&amp; rm -f "￼"</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
+				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26214,9 +26388,9 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>0509C64B-DFC9-44A5-AEAF-200780786B04</string>
+				<string>154F8D30-2F03-4C3B-BC05-97B7DB931A5D</string>
 				<key>UUID</key>
-				<string>469F5813-485E-47B5-B609-27CF56FF2C82</string>
+				<string>AA3A5C6D-466E-495D-870C-041CE63222A5</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>
@@ -26327,7 +26501,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
+				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -26368,7 +26542,7 @@ Script.complete()</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
+				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -26383,7 +26557,7 @@ Script.complete()</string>
 				<key>ShowWhenRun</key>
 				<false/>
 				<key>UUID</key>
-				<string>BE61039B-BBF4-42D0-B82B-B8C883147DE6</string>
+				<string>96F99154-C413-4EA0-BCA4-5C3402F39429</string>
 				<key>script</key>
 				<string>let fm = FileManager.local()
 let path = fm.joinPath(fm.documentsDirectory(), 'twitter.json')
@@ -26413,7 +26587,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>56B47AB3-604B-470D-8EC4-CC0D0BFBCAC8</string>
+				<string>D749642C-44F9-4693-AD46-4EE6BC2C85F0</string>
 				<key>UUID</key>
 				<string>E4894CE0-CECF-491B-8C5A-210F04B95F30</string>
 				<key>WFControlFlowMode</key>
@@ -27638,7 +27812,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
+				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
 				<key>WFCondition</key>
 				<integer>4</integer>
 				<key>WFConditionalActionString</key>
@@ -27697,7 +27871,7 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
+				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
 				<key>WFControlFlowMode</key>
 				<integer>1</integer>
 			</dict>
@@ -27728,9 +27902,9 @@ return {}</string>
 			<key>WFWorkflowActionParameters</key>
 			<dict>
 				<key>GroupingIdentifier</key>
-				<string>976AC433-5F47-40C7-AB35-9610D6355989</string>
+				<string>5CC26F44-D181-4880-BF70-3F762D409636</string>
 				<key>UUID</key>
-				<string>9C050171-C597-4F48-A43D-A40214B3FA0B</string>
+				<string>5306B467-45BC-448C-AE1A-96E0D2CED4BD</string>
 				<key>WFControlFlowMode</key>
 				<integer>2</integer>
 			</dict>

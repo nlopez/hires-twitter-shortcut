@@ -309,7 +309,22 @@ def main(src_path, dst_path):
 
     remove_pref(80)
 
-    # Work folder: a-Shell's Documents on iOS, iCloud Drive/Shortcuts/HiRes Twitter on Mac.
+    # First save of the default preferences. On macOS, saving a dictionary to
+    # "HiRes Tweet.txt" writes "HiRes Tweet.json", which the next run does not
+    # find. Naming the item first, as the other preference saves do, keeps ".txt".
+    sc.expect(49, "is.workflow.actions.documentpicker.save", "'VariableName': 'pref'")
+    sc.expect(79, "is.workflow.actions.setitemname", "'VariableName': 'pref'")
+    name_pref = copy.deepcopy(a[79])
+    name_pref["WFWorkflowActionParameters"]["UUID"] = new_uuid()
+    save_pref = copy.deepcopy(a[49])
+    save_pref["WFWorkflowActionParameters"].update(
+        UUID=new_uuid(),
+        WFInput=output_of([name_pref], 0, "Renamed Item"),
+        WFFileDestinationPath="",
+    )
+    sc.wrap(49, 50, [name_pref, save_pref])
+
+    # Work folder: a-Shell's Documents on iOS, iCloud Drive/Shortcuts/HiRes Twitter.nosync on Mac.
     sc.expect(10, ASHELL, "echo $APPNAME")
     sc.expect(16, "is.workflow.actions.conditional")
     shortcuts_folder = action(
@@ -330,7 +345,7 @@ def main(src_path, dst_path):
         "is.workflow.actions.documentpicker.open",
         UUID=new_uuid(),
         WFFile=output_of([shortcuts_folder], 0, "Folder"),
-        WFGetFilePath="HiRes Twitter",
+        WFGetFilePath="HiRes Twitter.nosync",
         WFShowFilePicker=False,
         WFFileErrorIfNotFound=True,
     )

@@ -14,7 +14,7 @@ iOS still runs the original actions.
 
 - Requires `node` and `ffmpeg` on the Mac (`brew install node ffmpeg`).
 - Downloads public tweets only, using a guest token. Logging in is not supported on the Mac.
-- Temporary files go in `iCloud Drive/Shortcuts/HiRes Twitter`, and the
+- Temporary files go in `iCloud Drive/Shortcuts/HiRes Twitter.nosync`, which iCloud does not sync, and the
   lookup script's state goes in `~/Library/Application Support/HiRes Twitter`.
 
 The Mac pieces live in `mac/`. `scripts/add-macos.py` applies them to an
